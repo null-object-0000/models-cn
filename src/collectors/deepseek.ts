@@ -389,8 +389,28 @@ export function parseDeepSeekPage(
   const contextTokens = parseTokenCount(contextRow.at(-1) ?? "");
   const maxOutputTokens = parseTokenCount(outputRow.at(-1) ?? "");
 
+  /**
+   * Feature rows are located through the guide link they point at, not through
+   * the row label, which already changed once ("JSON Mode" → "Json Output").
+   * The links also gained a trailing slash (`/guides/json_mode/` instead of
+   * `/guides/json_mode`) and may be absolute, so compare a normalized path
+   * instead of the raw href suffix. A bare suffix match silently missed every
+   * required feature row and marked the whole source unhealthy.
+   */
+  const findFeatureRow = (hrefSuffix: string) =>
+    table
+      .find("a[href]")
+      .filter((_, link) => {
+        const href = ($(link).attr("href") ?? "")
+          .split(/[?#]/, 1)[0]!
+          .replace(/\/+$/, "");
+        return href === hrefSuffix || href.endsWith(`/${hrefSuffix}`);
+      })
+      .first()
+      .closest("tr");
+
   const featureValues = (hrefSuffix: string): string[] => {
-    const row = table.find(`a[href$="${hrefSuffix}"]`).first().closest("tr");
+    const row = findFeatureRow(hrefSuffix);
     if (!row.length) throw new Error(`Feature row ${hrefSuffix} is missing`);
     return valuesForModels(rowTexts($, row.get(0)!), modelIds.length);
   };
@@ -402,7 +422,7 @@ export function parseDeepSeekPage(
    * data/manual/capabilities.json apply instead.
    */
   const optionalFeatureValues = (hrefSuffix: string): string[] | undefined => {
-    const row = table.find(`a[href$="${hrefSuffix}"]`).first().closest("tr");
+    const row = findFeatureRow(hrefSuffix);
     if (!row.length) return undefined;
     return valuesForModels(rowTexts($, row.get(0)!), modelIds.length);
   };

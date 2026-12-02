@@ -114,6 +114,30 @@ describe("parseDeepSeekPage", () => {
     ]);
   });
 
+  it("accepts feature links with trailing slashes and absolute URLs", () => {
+    const relative = html.replaceAll(
+      /href="(\/zh-cn\/guides\/[a-z_]+)"/g,
+      'href="$1/"',
+    );
+    const absolute = html.replaceAll(
+      /href="(\/zh-cn\/guides\/[a-z_]+)"/g,
+      'href="https://api-docs.deepseek.com$1/"',
+    );
+    for (const [name, variant] of [
+      ["trailing slash", relative],
+      ["absolute URL", absolute],
+    ] as const) {
+      expect(variant, name).not.toBe(html);
+      const data = parseDeepSeekPage(variant, DEEPSEEK_SOURCES[0]);
+      expect(data.models[0]?.capabilities, name).toMatchObject({
+        jsonOutput: true,
+        toolCalls: true,
+        chatPrefixCompletion: true,
+        fimCompletion: "non-thinking-only",
+      });
+    }
+  });
+
   it("extracts announced peak and off-peak CNY prices with daily windows", () => {
     const data = parseDeepSeekPage(html, DEEPSEEK_SOURCES[0]);
     expect(data.models[0]?.prices.slice(1)).toEqual([
