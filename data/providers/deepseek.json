@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-11-17T09:15:40.040Z",
-    "lastAttemptAt": "2026-11-17T09:15:40.040Z",
+    "lastSuccessfulAt": "2026-12-02T04:42:07.192Z",
+    "lastAttemptAt": "2026-12-02T04:42:07.192Z",
     "consecutiveFailures": 0
   },
   "id": "deepseek",
@@ -764,16 +764,16 @@
       "kind": "pricing",
       "locale": "zh-CN",
       "currency": "CNY",
-      "retrievedAt": "2026-10-18T05:58:15.131Z",
-      "contentHash": "sha256:cc14d4c7a054d54a40195df12b404d51c56e5cabac3b5e3e01c81d3b6e21d829"
+      "retrievedAt": "2026-12-02T04:42:07.192Z",
+      "contentHash": "sha256:6b73d6bd7e72eeac6aba1039d33536248ecb8a8882ce4e5f062bc7cba69f76f2"
     },
     {
       "url": "https://api-docs.deepseek.com/quick_start/pricing/",
       "kind": "pricing",
       "locale": "en",
       "currency": "USD",
-      "retrievedAt": "2026-10-18T05:58:15.131Z",
-      "contentHash": "sha256:819e14f3126e50eeb8324747750c2a0b931a2679adf3fb6d9b256d29c9dd34bb"
+      "retrievedAt": "2026-12-02T04:42:07.192Z",
+      "contentHash": "sha256:14e58d1b837e98c8b02120dfa15ebef7b58fee756b7962ddb5ce2610d75ca77c"
     }
   ]
 }
