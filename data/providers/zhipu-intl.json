@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-11-17T09:15:40.092Z",
-    "lastAttemptAt": "2026-11-17T09:15:40.092Z",
+    "lastSuccessfulAt": "2026-12-02T04:42:07.178Z",
+    "lastAttemptAt": "2026-12-02T04:42:07.178Z",
     "consecutiveFailures": 0,
     "warnings": [
       {
@@ -30,6 +30,50 @@
     "openai": "https://api.z.ai/api/paas/v4"
   },
   "models": [
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "createdAt": "2026-11-23T00:00:00.000+08:00",
+      "createdAtSource": "release-notes",
+      "createdAtEvidence": {
+        "releaseNotesMentioned": true
+      },
+      "aliases": [],
+      "capabilities": {
+        "thinking": true,
+        "toolCalls": true,
+        "jsonOutput": true
+      },
+      "capabilitiesSource": "docs",
+      "capabilitiesEvidence": {
+        "sectionPresent": true,
+        "parsedFields": [
+          "thinking",
+          "toolCalls",
+          "jsonOutput"
+        ],
+        "defaultedFields": []
+      },
+      "limits": {
+        "contextTokens": 1000000,
+        "maxOutputTokens": 131072
+      },
+      "prices": [
+        {
+          "market": "international",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "rateType": "standard",
+          "input": {
+            "standard": 1.4,
+            "cacheHit": 0.26
+          },
+          "output": 4.4,
+          "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
+          "validFrom": "2026-12-02T04:42:09.816Z"
+        }
+      ]
+    },
     {
       "id": "glm-5.3",
       "name": "GLM-5.3",
@@ -787,29 +831,29 @@
       "kind": "pricing",
       "locale": "en",
       "currency": "USD",
-      "retrievedAt": "2026-11-02T01:06:33.552Z",
-      "contentHash": "sha256:dc399b139b8e0a2e1abd84f37197b809e94f3efce9b3dd457fadf8ac112cd773"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:9fba464f60b86b9fdd98716b8a4ac1dda7b400ac89f4615ba75be03cb41998fa"
     },
     {
       "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview.md",
       "kind": "model-metadata",
       "locale": "zh-CN",
-      "retrievedAt": "2026-11-17T09:15:40.092Z",
-      "contentHash": "sha256:1c7839f0582c03ad1d24f07f01bcdd006e256c32e6316096d21f72a58a212796"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:e7bcce644bf8f1922fbb116cb57a56bbe8c328c0892fe7070bf18207962cc4b4"
     },
     {
       "url": "https://docs.bigmodel.cn/cn/update/new-releases.md",
       "kind": "model-metadata",
       "locale": "zh-CN",
-      "retrievedAt": "2026-11-17T09:15:40.092Z",
-      "contentHash": "sha256:ad8eb169ee500962a2cf48f71d131285718be2d2c3badea4ac8ed11f2db8a42a"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:144d689dc7b5d235fd897781e9f077078e0dc13e1522974edc55cf0a551c5cc0"
     },
     {
       "url": "https://docs.z.ai/release-notes/new-released.md",
       "kind": "model-metadata",
       "locale": "en",
-      "retrievedAt": "2026-11-17T09:15:40.092Z",
-      "contentHash": "sha256:ad8eb169ee500962a2cf48f71d131285718be2d2c3badea4ac8ed11f2db8a42a"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:144d689dc7b5d235fd897781e9f077078e0dc13e1522974edc55cf0a551c5cc0"
     }
   ]
 }

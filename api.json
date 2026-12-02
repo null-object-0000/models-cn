@@ -5,8 +5,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:15:40.040Z",
-        "lastAttemptAt": "2026-11-17T09:15:40.040Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:07.192Z",
+        "lastAttemptAt": "2026-12-02T04:42:07.192Z",
         "consecutiveFailures": 0
       },
       "id": "deepseek",
@@ -767,16 +767,16 @@
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-10-18T05:58:15.131Z",
-          "contentHash": "sha256:cc14d4c7a054d54a40195df12b404d51c56e5cabac3b5e3e01c81d3b6e21d829"
+          "retrievedAt": "2026-12-02T04:42:07.192Z",
+          "contentHash": "sha256:6b73d6bd7e72eeac6aba1039d33536248ecb8a8882ce4e5f062bc7cba69f76f2"
         },
         {
           "url": "https://api-docs.deepseek.com/quick_start/pricing/",
           "kind": "pricing",
           "locale": "en",
           "currency": "USD",
-          "retrievedAt": "2026-10-18T05:58:15.131Z",
-          "contentHash": "sha256:819e14f3126e50eeb8324747750c2a0b931a2679adf3fb6d9b256d29c9dd34bb"
+          "retrievedAt": "2026-12-02T04:42:07.192Z",
+          "contentHash": "sha256:14e58d1b837e98c8b02120dfa15ebef7b58fee756b7962ddb5ce2610d75ca77c"
         }
       ]
     },
@@ -784,8 +784,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:15:40.059Z",
-        "lastAttemptAt": "2026-11-17T09:15:40.059Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:07.146Z",
+        "lastAttemptAt": "2026-12-02T04:42:07.146Z",
         "consecutiveFailures": 0
       },
       "id": "longcat",
@@ -1009,7 +1009,7 @@
           "url": "https://api.longcat.chat/openai/v1/models",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-11-17T09:15:40.059Z",
+          "retrievedAt": "2026-12-02T04:42:07.146Z",
           "contentHash": "sha256:96dbf4ff734727757ed7cdce2e8c06120acf1e687093374cd1f1510e4dd9cea4"
         },
         {
@@ -1025,8 +1025,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:15:40.068Z",
-        "lastAttemptAt": "2026-11-17T09:15:40.068Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:07.162Z",
+        "lastAttemptAt": "2026-12-02T04:42:07.162Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-cn",
@@ -1397,8 +1397,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:15:40.073Z",
-        "lastAttemptAt": "2026-11-17T09:15:40.073Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:07.166Z",
+        "lastAttemptAt": "2026-12-02T04:42:07.166Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-intl",
@@ -1769,8 +1769,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:15:40.075Z",
-        "lastAttemptAt": "2026-11-17T09:15:40.075Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:07.168Z",
+        "lastAttemptAt": "2026-12-02T04:42:07.168Z",
         "consecutiveFailures": 0
       },
       "id": "qwen-cn",
@@ -2484,16 +2484,16 @@
           "url": "https://www.qianwenai.com/models",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-17T09:15:40.075Z",
-          "contentHash": "sha256:d3410b41090e5a2fdde5595c626f174d7eb0925b8f8eabc6775f6bb8337231c8"
+          "retrievedAt": "2026-12-02T04:42:07.168Z",
+          "contentHash": "sha256:3aa8cb0e86451f059fbc39fbf1234d5ab5ff24a15b8381005bfcf4242a987316"
         },
         {
           "url": "https://www.qianwenai.com/models",
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-11-17T09:15:40.075Z",
-          "contentHash": "sha256:a8859cb690d6b1aab9069e44b804402f458d001e709c041c839e1130a81940e2"
+          "retrievedAt": "2026-12-02T04:42:07.168Z",
+          "contentHash": "sha256:f8243a6165d89a4c57eead906e6437f2200223d04e596d0bc1595236664d3237"
         }
       ]
     },
@@ -2511,8 +2511,8 @@
       },
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:15:40.093Z",
-        "lastAttemptAt": "2026-11-17T09:15:40.093Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:07.181Z",
+        "lastAttemptAt": "2026-12-02T04:42:07.181Z",
         "consecutiveFailures": 0
       },
       "models": [
@@ -2739,8 +2739,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:15:40.090Z",
-        "lastAttemptAt": "2026-11-17T09:15:40.090Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:07.178Z",
+        "lastAttemptAt": "2026-12-02T04:42:07.178Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -2773,6 +2773,50 @@
         "openai": "https://open.bigmodel.cn/api/paas/v4"
       },
       "models": [
+        {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "createdAt": "2026-11-23T00:00:00.000+08:00",
+          "createdAtSource": "release-notes",
+          "createdAtEvidence": {
+            "releaseNotesMentioned": true
+          },
+          "aliases": [],
+          "capabilities": {
+            "thinking": true,
+            "toolCalls": true,
+            "jsonOutput": true
+          },
+          "capabilitiesSource": "docs",
+          "capabilitiesEvidence": {
+            "sectionPresent": true,
+            "parsedFields": [
+              "thinking",
+              "toolCalls",
+              "jsonOutput"
+            ],
+            "defaultedFields": []
+          },
+          "limits": {
+            "contextTokens": 1000000,
+            "maxOutputTokens": 131072
+          },
+          "prices": [
+            {
+              "market": "china",
+              "currency": "CNY",
+              "unit": "1M_tokens",
+              "rateType": "standard",
+              "input": {
+                "standard": 8,
+                "cacheHit": 2
+              },
+              "output": 28,
+              "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+              "validFrom": "2026-12-02T04:42:09.727Z"
+            }
+          ]
+        },
         {
           "id": "glm-5.3",
           "name": "GLM-5.3",
@@ -3666,37 +3710,37 @@
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-10-21T12:57:55.149Z",
-          "contentHash": "sha256:eb4d04ec4059f56970a0edf50ea095a00c4d46614e69d5a0e103da5212b57b6c"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:5d464ed8f31b3a31ea93d66e14daa474bcf3686efafab37366ad752dea6eb498"
         },
         {
           "url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-10-21T12:57:55.149Z",
-          "contentHash": "sha256:eb4d04ec4059f56970a0edf50ea095a00c4d46614e69d5a0e103da5212b57b6c"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:5d464ed8f31b3a31ea93d66e14daa474bcf3686efafab37366ad752dea6eb498"
         },
         {
           "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview.md",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-17T09:15:40.090Z",
-          "contentHash": "sha256:02927591b4aad16fd2642694b0b4189f77ea7a60e9288d2ddfe419f33c5e011f"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:360a2aba1904a0d43a3b310f774e6288ea2bdb32c363d1442b29628a9776da6f"
         },
         {
           "url": "https://docs.bigmodel.cn/cn/update/new-releases.md",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-10-21T12:57:55.149Z",
-          "contentHash": "sha256:c201721722c74e2b93cc5c50d77ad24ffd737ece2700ca92ae83d5a7b19d8d41"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:726411c5ffa4ace0080e4f97b2507835e14c4f81c4d169d2f06d15bc22e879e5"
         },
         {
           "url": "https://docs.z.ai/release-notes/new-released.md",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-10-21T12:57:55.149Z",
-          "contentHash": "sha256:c201721722c74e2b93cc5c50d77ad24ffd737ece2700ca92ae83d5a7b19d8d41"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:726411c5ffa4ace0080e4f97b2507835e14c4f81c4d169d2f06d15bc22e879e5"
         }
       ]
     },
@@ -3704,8 +3748,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:15:40.092Z",
-        "lastAttemptAt": "2026-11-17T09:15:40.092Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:07.178Z",
+        "lastAttemptAt": "2026-12-02T04:42:07.178Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -3732,6 +3776,50 @@
         "openai": "https://api.z.ai/api/paas/v4"
       },
       "models": [
+        {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "createdAt": "2026-11-23T00:00:00.000+08:00",
+          "createdAtSource": "release-notes",
+          "createdAtEvidence": {
+            "releaseNotesMentioned": true
+          },
+          "aliases": [],
+          "capabilities": {
+            "thinking": true,
+            "toolCalls": true,
+            "jsonOutput": true
+          },
+          "capabilitiesSource": "docs",
+          "capabilitiesEvidence": {
+            "sectionPresent": true,
+            "parsedFields": [
+              "thinking",
+              "toolCalls",
+              "jsonOutput"
+            ],
+            "defaultedFields": []
+          },
+          "limits": {
+            "contextTokens": 1000000,
+            "maxOutputTokens": 131072
+          },
+          "prices": [
+            {
+              "market": "international",
+              "currency": "USD",
+              "unit": "1M_tokens",
+              "rateType": "standard",
+              "input": {
+                "standard": 1.4,
+                "cacheHit": 0.26
+              },
+              "output": 4.4,
+              "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
+              "validFrom": "2026-12-02T04:42:09.816Z"
+            }
+          ]
+        },
         {
           "id": "glm-5.3",
           "name": "GLM-5.3",
@@ -4489,29 +4577,29 @@
           "kind": "pricing",
           "locale": "en",
           "currency": "USD",
-          "retrievedAt": "2026-11-02T01:06:33.552Z",
-          "contentHash": "sha256:dc399b139b8e0a2e1abd84f37197b809e94f3efce9b3dd457fadf8ac112cd773"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:9fba464f60b86b9fdd98716b8a4ac1dda7b400ac89f4615ba75be03cb41998fa"
         },
         {
           "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview.md",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-17T09:15:40.092Z",
-          "contentHash": "sha256:1c7839f0582c03ad1d24f07f01bcdd006e256c32e6316096d21f72a58a212796"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:e7bcce644bf8f1922fbb116cb57a56bbe8c328c0892fe7070bf18207962cc4b4"
         },
         {
           "url": "https://docs.bigmodel.cn/cn/update/new-releases.md",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-17T09:15:40.092Z",
-          "contentHash": "sha256:ad8eb169ee500962a2cf48f71d131285718be2d2c3badea4ac8ed11f2db8a42a"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:144d689dc7b5d235fd897781e9f077078e0dc13e1522974edc55cf0a551c5cc0"
         },
         {
           "url": "https://docs.z.ai/release-notes/new-released.md",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-11-17T09:15:40.092Z",
-          "contentHash": "sha256:ad8eb169ee500962a2cf48f71d131285718be2d2c3badea4ac8ed11f2db8a42a"
+          "retrievedAt": "2026-12-02T04:42:07.178Z",
+          "contentHash": "sha256:144d689dc7b5d235fd897781e9f077078e0dc13e1522974edc55cf0a551c5cc0"
         }
       ]
     }
@@ -4522,8 +4610,8 @@
       "provider": "deepseek",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:16:04.862Z",
-        "lastAttemptAt": "2026-11-17T09:16:04.862Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:41.409Z",
+        "lastAttemptAt": "2026-12-02T04:42:41.409Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4562,8 +4650,8 @@
       "provider": "longcat",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:16:05.548Z",
-        "lastAttemptAt": "2026-11-17T09:16:05.548Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:41.828Z",
+        "lastAttemptAt": "2026-12-02T04:42:41.828Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4613,8 +4701,8 @@
       "provider": "moonshot-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:16:06.027Z",
-        "lastAttemptAt": "2026-11-17T09:16:06.027Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:42.192Z",
+        "lastAttemptAt": "2026-12-02T04:42:42.192Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4671,8 +4759,8 @@
       "provider": "moonshot-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:16:09.717Z",
-        "lastAttemptAt": "2026-11-17T09:16:09.717Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:43.538Z",
+        "lastAttemptAt": "2026-12-02T04:42:43.538Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4729,14 +4817,14 @@
       "provider": "zhipu-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:16:10.079Z",
-        "lastAttemptAt": "2026-11-17T09:16:10.079Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:43.911Z",
+        "lastAttemptAt": "2026-12-02T04:42:43.911Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://open.bigmodel.cn/api/paas/v4/models",
-        "retrievedAt": "2026-11-02T22:20:47.361Z",
-        "contentHash": "sha256:b67b92c38ed8cf1b061338b8bf41ec1821ced4b5bfd14b0119e713df4740d158"
+        "retrievedAt": "2026-12-02T04:42:43.911Z",
+        "contentHash": "sha256:a100c9c2ae38e71f63091a8e9451fb60afedbfa7f6ccebcb673b9a8a557b1166"
       },
       "models": [
         {
@@ -4786,6 +4874,10 @@
         {
           "id": "glm-5.3-flashx-legal",
           "ownedBy": "z-ai"
+        },
+        {
+          "id": "glm-5.4",
+          "ownedBy": "z-ai"
         }
       ],
       "comparison": {
@@ -4800,7 +4892,8 @@
           "glm-5.3",
           "glm-5.3-flash",
           "glm-5.3-flashx",
-          "glm-5.3-flashx-legal"
+          "glm-5.3-flashx-legal",
+          "glm-5.4"
         ],
         "aliasesAndListed": [],
         "listedWithoutPricing": [
@@ -4822,14 +4915,14 @@
       "provider": "zhipu-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:16:10.451Z",
-        "lastAttemptAt": "2026-11-17T09:16:10.451Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:44.464Z",
+        "lastAttemptAt": "2026-12-02T04:42:44.464Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://api.z.ai/api/paas/v4/models",
-        "retrievedAt": "2026-11-02T22:20:48.396Z",
-        "contentHash": "sha256:b67b92c38ed8cf1b061338b8bf41ec1821ced4b5bfd14b0119e713df4740d158"
+        "retrievedAt": "2026-12-02T04:42:44.464Z",
+        "contentHash": "sha256:a100c9c2ae38e71f63091a8e9451fb60afedbfa7f6ccebcb673b9a8a557b1166"
       },
       "models": [
         {
@@ -4879,6 +4972,10 @@
         {
           "id": "glm-5.3-flashx-legal",
           "ownedBy": "z-ai"
+        },
+        {
+          "id": "glm-5.4",
+          "ownedBy": "z-ai"
         }
       ],
       "comparison": {
@@ -4894,7 +4991,8 @@
           "glm-5.3",
           "glm-5.3-flash",
           "glm-5.3-flashx",
-          "glm-5.3-flashx-legal"
+          "glm-5.3-flashx-legal",
+          "glm-5.4"
         ],
         "aliasesAndListed": [],
         "listedWithoutPricing": [
@@ -4915,14 +5013,14 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-11-17T09:16:04.027Z",
-        "lastAttemptAt": "2026-11-17T09:16:04.027Z",
+        "lastSuccessfulAt": "2026-12-02T04:42:40.731Z",
+        "lastAttemptAt": "2026-12-02T04:42:40.731Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://models.dev/api.json",
-        "retrievedAt": "2026-11-17T09:16:04.027Z",
-        "contentHash": "sha256:64409ca95a896a6a0c738e4243254d50b68143b94eef435bc116cc6afdc986a7"
+        "retrievedAt": "2026-12-02T04:42:40.731Z",
+        "contentHash": "sha256:02eeb5d490f5d1c8c7a9187bf9a029b750580797706dd9b7ed3c59a082bbd397"
       },
       "models": [
         {
@@ -5972,7 +6070,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 200000,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -6050,7 +6148,7 @@
             {
               "field": "limits.contextTokens",
               "official": null,
-              "reference": 200000,
+              "reference": 202752,
               "status": "missing"
             },
             {
@@ -6124,7 +6222,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 204800,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -6202,7 +6300,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 204800,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -6358,7 +6456,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 200000,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -6436,7 +6534,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 200000,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -6670,7 +6768,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 200000,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -6748,7 +6846,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 204800,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -6826,7 +6924,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 204800,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -6982,7 +7080,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 200000,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -7060,7 +7158,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 200000,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -7138,7 +7236,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 200000,
+              "reference": 202752,
               "status": "match"
             },
             {
@@ -7522,6 +7620,88 @@
           ]
         },
         {
+          "provider": "longcat",
+          "model": "LongCat-2.5",
+          "referenceProvider": "longcat",
+          "referenceModel": "LongCat-2.5",
+          "referenceUrl": "https://models.dev/models/longcat/LongCat-2.5/",
+          "status": "partial",
+          "checks": [
+            {
+              "field": "createdAt",
+              "official": null,
+              "reference": "2026-11-02",
+              "status": "missing"
+            },
+            {
+              "field": "limits.contextTokens",
+              "official": 1048576,
+              "reference": 1048576,
+              "status": "match"
+            },
+            {
+              "field": "limits.maxOutputTokens",
+              "official": 262144,
+              "reference": 262144,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.thinking",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.toolCalls",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.inputModalities",
+              "official": [
+                "text",
+                "image",
+                "video"
+              ],
+              "reference": [
+                "text",
+                "image",
+                "video"
+              ],
+              "status": "match"
+            },
+            {
+              "field": "capabilities.outputModalities",
+              "official": [
+                "text"
+              ],
+              "reference": [
+                "text"
+              ],
+              "status": "match"
+            },
+            {
+              "field": "prices.USD.input.standard",
+              "official": null,
+              "reference": 0.3,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.cacheHit",
+              "official": null,
+              "reference": 0.006,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.output",
+              "official": null,
+              "reference": 1.2,
+              "status": "missing"
+            }
+          ]
+        },
+        {
           "provider": "moonshot-cn",
           "model": "kimi-k3.1-pro",
           "referenceProvider": "moonshotai",
@@ -7842,6 +8022,89 @@
               "official": 20,
               "reference": 20,
               "status": "match"
+            }
+          ]
+        },
+        {
+          "provider": "qwen-cn",
+          "model": "qwen4-max",
+          "referenceProvider": "alibaba",
+          "referenceModel": "qwen4-max",
+          "referenceUrl": "https://models.dev/models/alibaba/qwen4-max/",
+          "status": "mismatch",
+          "checks": [
+            {
+              "field": "createdAt",
+              "official": "2026-11-16",
+              "reference": "2026-11-16",
+              "status": "match"
+            },
+            {
+              "field": "limits.contextTokens",
+              "official": 1000000,
+              "reference": 1000000,
+              "status": "match"
+            },
+            {
+              "field": "limits.maxOutputTokens",
+              "official": 131072,
+              "reference": 262144,
+              "status": "mismatch"
+            },
+            {
+              "field": "capabilities.thinking",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.toolCalls",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.inputModalities",
+              "official": [
+                "text",
+                "image",
+                "video"
+              ],
+              "reference": [
+                "text",
+                "image",
+                "video",
+                "pdf"
+              ],
+              "status": "mismatch"
+            },
+            {
+              "field": "capabilities.outputModalities",
+              "official": [
+                "text"
+              ],
+              "reference": [
+                "text"
+              ],
+              "status": "match"
+            },
+            {
+              "field": "prices.USD.input.standard",
+              "official": null,
+              "reference": 1.5,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.cacheHit",
+              "official": null,
+              "reference": 0.075,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.output",
+              "official": null,
+              "reference": 4.5,
+              "status": "missing"
             }
           ]
         },
@@ -8496,6 +8759,86 @@
         },
         {
           "provider": "tencent-hunyuan",
+          "model": "hy4-flash",
+          "referenceProvider": "tencent-tokenhub",
+          "referenceModel": "hy4-flash",
+          "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy4-flash/",
+          "status": "partial",
+          "checks": [
+            {
+              "field": "createdAt",
+              "official": null,
+              "reference": "2026-11-16",
+              "status": "missing"
+            },
+            {
+              "field": "limits.contextTokens",
+              "official": 1048576,
+              "reference": 1048576,
+              "status": "match"
+            },
+            {
+              "field": "limits.maxOutputTokens",
+              "official": 65536,
+              "reference": 65536,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.thinking",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.toolCalls",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.inputModalities",
+              "official": [
+                "text",
+                "image"
+              ],
+              "reference": [
+                "text",
+                "image"
+              ],
+              "status": "match"
+            },
+            {
+              "field": "capabilities.outputModalities",
+              "official": [
+                "text"
+              ],
+              "reference": [
+                "text"
+              ],
+              "status": "match"
+            },
+            {
+              "field": "prices.USD.input.standard",
+              "official": null,
+              "reference": 0.07,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.cacheHit",
+              "official": null,
+              "reference": 0.003,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.output",
+              "official": null,
+              "reference": 0.281,
+              "status": "missing"
+            }
+          ]
+        },
+        {
+          "provider": "tencent-hunyuan",
           "model": "hy4",
           "referenceProvider": "tencent-tokenhub",
           "referenceModel": "hy4",
@@ -8580,7 +8923,7 @@
           "referenceProvider": "tencent-tokenhub",
           "referenceModel": "hy4-preview",
           "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy4-preview/",
-          "status": "mismatch",
+          "status": "partial",
           "checks": [
             {
               "field": "createdAt",
@@ -8591,14 +8934,14 @@
             {
               "field": "limits.contextTokens",
               "official": 1048576,
-              "reference": 1024000,
+              "reference": 1048576,
               "status": "match"
             },
             {
               "field": "limits.maxOutputTokens",
               "official": 65536,
-              "reference": 64000,
-              "status": "mismatch"
+              "reference": 65536,
+              "status": "match"
             },
             {
               "field": "capabilities.thinking",
@@ -8713,19 +9056,96 @@
             {
               "field": "prices.USD.input.standard",
               "official": null,
-              "reference": 0,
+              "reference": 0.132,
               "status": "missing"
             },
             {
               "field": "prices.USD.input.cacheHit",
               "official": null,
-              "reference": 0,
+              "reference": 0.033,
               "status": "missing"
             },
             {
               "field": "prices.USD.output",
               "official": null,
-              "reference": 0,
+              "reference": 0.528,
+              "status": "missing"
+            }
+          ]
+        },
+        {
+          "provider": "zhipu-cn",
+          "model": "glm-5.4",
+          "referenceProvider": "zhipuai",
+          "referenceModel": "glm-5.4",
+          "referenceUrl": "https://models.dev/models/zhipuai/glm-5.4/",
+          "status": "partial",
+          "checks": [
+            {
+              "field": "createdAt",
+              "official": "2026-11-23",
+              "reference": "2026-11-23",
+              "status": "match"
+            },
+            {
+              "field": "limits.contextTokens",
+              "official": 1000000,
+              "reference": 1000000,
+              "status": "match"
+            },
+            {
+              "field": "limits.maxOutputTokens",
+              "official": 131072,
+              "reference": 131072,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.thinking",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.toolCalls",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.inputModalities",
+              "official": null,
+              "reference": [
+                "text",
+                "image",
+                "video",
+                "pdf"
+              ],
+              "status": "missing"
+            },
+            {
+              "field": "capabilities.outputModalities",
+              "official": null,
+              "reference": [
+                "text"
+              ],
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.standard",
+              "official": null,
+              "reference": 1.19516,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.cacheHit",
+              "official": null,
+              "reference": 0.29879,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.output",
+              "official": null,
+              "reference": 4.18306,
               "status": "missing"
             }
           ]
@@ -8891,6 +9311,160 @@
           ]
         },
         {
+          "provider": "zhipu-cn",
+          "model": "glm-5.3-flashx-legal",
+          "referenceProvider": "zhipuai",
+          "referenceModel": "glm-5.3-flashx-legal",
+          "referenceUrl": "https://models.dev/models/zhipuai/glm-5.3-flashx-legal/",
+          "status": "partial",
+          "checks": [
+            {
+              "field": "createdAt",
+              "official": null,
+              "reference": "2026-11-02",
+              "status": "missing"
+            },
+            {
+              "field": "limits.contextTokens",
+              "official": 1000000,
+              "reference": 1000000,
+              "status": "match"
+            },
+            {
+              "field": "limits.maxOutputTokens",
+              "official": 131072,
+              "reference": 131072,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.thinking",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.toolCalls",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.inputModalities",
+              "official": null,
+              "reference": [
+                "text",
+                "image",
+                "video",
+                "pdf"
+              ],
+              "status": "missing"
+            },
+            {
+              "field": "capabilities.outputModalities",
+              "official": null,
+              "reference": [
+                "text"
+              ],
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.standard",
+              "official": null,
+              "reference": 0.29943,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.cacheHit",
+              "official": null,
+              "reference": 0.08534,
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.output",
+              "official": null,
+              "reference": 1.04801,
+              "status": "missing"
+            }
+          ]
+        },
+        {
+          "provider": "zhipu-intl",
+          "model": "glm-5.4",
+          "referenceProvider": "zai",
+          "referenceModel": "glm-5.4",
+          "referenceUrl": "https://models.dev/models/zai/glm-5.4/",
+          "status": "partial",
+          "checks": [
+            {
+              "field": "createdAt",
+              "official": "2026-11-23",
+              "reference": "2026-11-23",
+              "status": "match"
+            },
+            {
+              "field": "limits.contextTokens",
+              "official": 1000000,
+              "reference": 1000000,
+              "status": "match"
+            },
+            {
+              "field": "limits.maxOutputTokens",
+              "official": 131072,
+              "reference": 131072,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.thinking",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.toolCalls",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.inputModalities",
+              "official": null,
+              "reference": [
+                "text",
+                "image",
+                "video",
+                "pdf"
+              ],
+              "status": "missing"
+            },
+            {
+              "field": "capabilities.outputModalities",
+              "official": null,
+              "reference": [
+                "text"
+              ],
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.standard",
+              "official": 1.4,
+              "reference": 1.4,
+              "status": "match"
+            },
+            {
+              "field": "prices.USD.input.cacheHit",
+              "official": 0.26,
+              "reference": 0.26,
+              "status": "match"
+            },
+            {
+              "field": "prices.USD.output",
+              "official": 4.4,
+              "reference": 4.4,
+              "status": "match"
+            }
+          ]
+        },
+        {
           "provider": "zhipu-intl",
           "model": "glm-5.3-flash",
           "referenceProvider": "zai",
@@ -9052,6 +9626,83 @@
         },
         {
           "provider": "zhipu-intl",
+          "model": "glm-5.3-flashx-legal",
+          "referenceProvider": "zai",
+          "referenceModel": "glm-5.3-flashx-legal",
+          "referenceUrl": "https://models.dev/models/zai/glm-5.3-flashx-legal/",
+          "status": "partial",
+          "checks": [
+            {
+              "field": "createdAt",
+              "official": null,
+              "reference": "2026-11-02",
+              "status": "missing"
+            },
+            {
+              "field": "limits.contextTokens",
+              "official": 1000000,
+              "reference": 1000000,
+              "status": "match"
+            },
+            {
+              "field": "limits.maxOutputTokens",
+              "official": 131072,
+              "reference": 131072,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.thinking",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.toolCalls",
+              "official": true,
+              "reference": true,
+              "status": "match"
+            },
+            {
+              "field": "capabilities.inputModalities",
+              "official": null,
+              "reference": [
+                "text",
+                "image",
+                "video",
+                "pdf"
+              ],
+              "status": "missing"
+            },
+            {
+              "field": "capabilities.outputModalities",
+              "official": null,
+              "reference": [
+                "text"
+              ],
+              "status": "missing"
+            },
+            {
+              "field": "prices.USD.input.standard",
+              "official": 0.37,
+              "reference": 0.37,
+              "status": "match"
+            },
+            {
+              "field": "prices.USD.input.cacheHit",
+              "official": 0.075,
+              "reference": 0.075,
+              "status": "match"
+            },
+            {
+              "field": "prices.USD.output",
+              "official": 1.25,
+              "reference": 1.25,
+              "status": "match"
+            }
+          ]
+        },
+        {
+          "provider": "zhipu-intl",
           "model": "glm-4.6",
           "referenceProvider": "zai",
           "referenceModel": "glm-4.6",
@@ -9067,7 +9718,7 @@
             {
               "field": "limits.contextTokens",
               "official": 204800,
-              "reference": 204800,
+              "reference": 202752,
               "status": "match"
             },
             {

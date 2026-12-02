@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-11-17T09:15:40.090Z",
-    "lastAttemptAt": "2026-11-17T09:15:40.090Z",
+    "lastSuccessfulAt": "2026-12-02T04:42:07.178Z",
+    "lastAttemptAt": "2026-12-02T04:42:07.178Z",
     "consecutiveFailures": 0,
     "warnings": [
       {
@@ -36,6 +36,50 @@
     "openai": "https://open.bigmodel.cn/api/paas/v4"
   },
   "models": [
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "createdAt": "2026-11-23T00:00:00.000+08:00",
+      "createdAtSource": "release-notes",
+      "createdAtEvidence": {
+        "releaseNotesMentioned": true
+      },
+      "aliases": [],
+      "capabilities": {
+        "thinking": true,
+        "toolCalls": true,
+        "jsonOutput": true
+      },
+      "capabilitiesSource": "docs",
+      "capabilitiesEvidence": {
+        "sectionPresent": true,
+        "parsedFields": [
+          "thinking",
+          "toolCalls",
+          "jsonOutput"
+        ],
+        "defaultedFields": []
+      },
+      "limits": {
+        "contextTokens": 1000000,
+        "maxOutputTokens": 131072
+      },
+      "prices": [
+        {
+          "market": "china",
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "rateType": "standard",
+          "input": {
+            "standard": 8,
+            "cacheHit": 2
+          },
+          "output": 28,
+          "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+          "validFrom": "2026-12-02T04:42:09.727Z"
+        }
+      ]
+    },
     {
       "id": "glm-5.3",
       "name": "GLM-5.3",
@@ -929,37 +973,37 @@
       "kind": "pricing",
       "locale": "zh-CN",
       "currency": "CNY",
-      "retrievedAt": "2026-10-21T12:57:55.149Z",
-      "contentHash": "sha256:eb4d04ec4059f56970a0edf50ea095a00c4d46614e69d5a0e103da5212b57b6c"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:5d464ed8f31b3a31ea93d66e14daa474bcf3686efafab37366ad752dea6eb498"
     },
     {
       "url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
       "kind": "pricing",
       "locale": "zh-CN",
       "currency": "CNY",
-      "retrievedAt": "2026-10-21T12:57:55.149Z",
-      "contentHash": "sha256:eb4d04ec4059f56970a0edf50ea095a00c4d46614e69d5a0e103da5212b57b6c"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:5d464ed8f31b3a31ea93d66e14daa474bcf3686efafab37366ad752dea6eb498"
     },
     {
       "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview.md",
       "kind": "model-metadata",
       "locale": "zh-CN",
-      "retrievedAt": "2026-11-17T09:15:40.090Z",
-      "contentHash": "sha256:02927591b4aad16fd2642694b0b4189f77ea7a60e9288d2ddfe419f33c5e011f"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:360a2aba1904a0d43a3b310f774e6288ea2bdb32c363d1442b29628a9776da6f"
     },
     {
       "url": "https://docs.bigmodel.cn/cn/update/new-releases.md",
       "kind": "model-metadata",
       "locale": "zh-CN",
-      "retrievedAt": "2026-10-21T12:57:55.149Z",
-      "contentHash": "sha256:c201721722c74e2b93cc5c50d77ad24ffd737ece2700ca92ae83d5a7b19d8d41"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:726411c5ffa4ace0080e4f97b2507835e14c4f81c4d169d2f06d15bc22e879e5"
     },
     {
       "url": "https://docs.z.ai/release-notes/new-released.md",
       "kind": "model-metadata",
       "locale": "en",
-      "retrievedAt": "2026-10-21T12:57:55.149Z",
-      "contentHash": "sha256:c201721722c74e2b93cc5c50d77ad24ffd737ece2700ca92ae83d5a7b19d8d41"
+      "retrievedAt": "2026-12-02T04:42:07.178Z",
+      "contentHash": "sha256:726411c5ffa4ace0080e4f97b2507835e14c4f81c4d169d2f06d15bc22e879e5"
     }
   ]
 }
