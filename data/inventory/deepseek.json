@@ -3,8 +3,8 @@
   "provider": "deepseek",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-08T03:00:48.550Z",
-    "lastAttemptAt": "2026-12-08T03:00:48.550Z",
+    "lastSuccessfulAt": "2026-12-08T19:34:34.505Z",
+    "lastAttemptAt": "2026-12-08T19:34:34.505Z",
     "consecutiveFailures": 0
   },
   "source": {
