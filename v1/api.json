@@ -5,8 +5,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:21.158Z",
-        "lastAttemptAt": "2026-12-08T03:00:21.158Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:11.396Z",
+        "lastAttemptAt": "2026-12-08T19:34:11.396Z",
         "consecutiveFailures": 0
       },
       "id": "deepseek",
@@ -784,8 +784,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:21.174Z",
-        "lastAttemptAt": "2026-12-08T03:00:21.174Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:11.409Z",
+        "lastAttemptAt": "2026-12-08T19:34:11.409Z",
         "consecutiveFailures": 0
       },
       "id": "longcat",
@@ -1009,7 +1009,7 @@
           "url": "https://api.longcat.chat/openai/v1/models",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-12-08T03:00:21.174Z",
+          "retrievedAt": "2026-12-08T19:34:11.409Z",
           "contentHash": "sha256:96dbf4ff734727757ed7cdce2e8c06120acf1e687093374cd1f1510e4dd9cea4"
         },
         {
@@ -1025,8 +1025,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:21.181Z",
-        "lastAttemptAt": "2026-12-08T03:00:21.181Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:11.418Z",
+        "lastAttemptAt": "2026-12-08T19:34:11.418Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-cn",
@@ -1397,8 +1397,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:21.185Z",
-        "lastAttemptAt": "2026-12-08T03:00:21.185Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:11.422Z",
+        "lastAttemptAt": "2026-12-08T19:34:11.422Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-intl",
@@ -1769,8 +1769,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:21.188Z",
-        "lastAttemptAt": "2026-12-08T03:00:21.188Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:11.423Z",
+        "lastAttemptAt": "2026-12-08T19:34:11.423Z",
         "consecutiveFailures": 0
       },
       "id": "qwen-cn",
@@ -2484,16 +2484,16 @@
           "url": "https://www.qianwenai.com/models",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-12-08T03:00:21.188Z",
-          "contentHash": "sha256:66139f783d555aea9972b3a17a3a96225c8af0eb4799cdc196ec1404bd3ec850"
+          "retrievedAt": "2026-12-08T19:34:11.423Z",
+          "contentHash": "sha256:2dcbae6acd3a223b8bbae9d5194a93c92e3f4db8a3ed5abc40fdc963f16d9e48"
         },
         {
           "url": "https://www.qianwenai.com/models",
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-12-08T03:00:21.188Z",
-          "contentHash": "sha256:e9c17e3d80ca1242e6b0873e86f13c6e1edb48c0e6119212839ca85922ac6bd8"
+          "retrievedAt": "2026-12-08T19:34:11.423Z",
+          "contentHash": "sha256:7adbd4ffb4ea456d8815cab734778e9e314ef0b4f64bfdca0a724050973aeae1"
         }
       ]
     },
@@ -2511,8 +2511,8 @@
       },
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:21.205Z",
-        "lastAttemptAt": "2026-12-08T03:00:21.205Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:11.432Z",
+        "lastAttemptAt": "2026-12-08T19:34:11.432Z",
         "consecutiveFailures": 0
       },
       "models": [
@@ -2739,8 +2739,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:21.202Z",
-        "lastAttemptAt": "2026-12-08T03:00:21.202Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:11.431Z",
+        "lastAttemptAt": "2026-12-08T19:34:11.431Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -3748,8 +3748,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:21.204Z",
-        "lastAttemptAt": "2026-12-08T03:00:21.204Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:11.432Z",
+        "lastAttemptAt": "2026-12-08T19:34:11.432Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -4610,8 +4610,8 @@
       "provider": "deepseek",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:48.550Z",
-        "lastAttemptAt": "2026-12-08T03:00:48.550Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:34.505Z",
+        "lastAttemptAt": "2026-12-08T19:34:34.505Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4650,8 +4650,8 @@
       "provider": "longcat",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:49.256Z",
-        "lastAttemptAt": "2026-12-08T03:00:49.256Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:35.037Z",
+        "lastAttemptAt": "2026-12-08T19:34:35.037Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4701,8 +4701,8 @@
       "provider": "moonshot-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:49.589Z",
-        "lastAttemptAt": "2026-12-08T03:00:49.589Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:35.342Z",
+        "lastAttemptAt": "2026-12-08T19:34:35.342Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4759,8 +4759,8 @@
       "provider": "moonshot-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:51.278Z",
-        "lastAttemptAt": "2026-12-08T03:00:51.278Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:36.640Z",
+        "lastAttemptAt": "2026-12-08T19:34:36.640Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4817,8 +4817,8 @@
       "provider": "zhipu-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:51.698Z",
-        "lastAttemptAt": "2026-12-08T03:00:51.698Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:36.909Z",
+        "lastAttemptAt": "2026-12-08T19:34:36.909Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4915,8 +4915,8 @@
       "provider": "zhipu-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:52.175Z",
-        "lastAttemptAt": "2026-12-08T03:00:52.175Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:37.266Z",
+        "lastAttemptAt": "2026-12-08T19:34:37.266Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -5013,14 +5013,14 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T03:00:47.695Z",
-        "lastAttemptAt": "2026-12-08T03:00:47.695Z",
+        "lastSuccessfulAt": "2026-12-08T19:34:33.902Z",
+        "lastAttemptAt": "2026-12-08T19:34:33.902Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://models.dev/api.json",
-        "retrievedAt": "2026-12-08T03:00:47.695Z",
-        "contentHash": "sha256:8e1ffbbaba8540de9f3af8bda18eb89688441538b63a37f33f2695cd5c58dce2"
+        "retrievedAt": "2026-12-08T19:34:33.902Z",
+        "contentHash": "sha256:4cb5ee83afc969dca2178505f642d837b5520a0a2fc5ab3ad477eaadfab2555b"
       },
       "models": [
         {
@@ -8256,19 +8256,19 @@
             {
               "field": "prices.USD.input.standard",
               "official": null,
-              "reference": 0.15,
+              "reference": 0.113,
               "status": "missing"
             },
             {
               "field": "prices.USD.input.cacheHit",
               "official": null,
-              "reference": 0.016,
+              "reference": 0.014,
               "status": "missing"
             },
             {
               "field": "prices.USD.output",
               "official": null,
-              "reference": 0.47,
+              "reference": 0.382,
               "status": "missing"
             }
           ]
@@ -8338,19 +8338,19 @@
             {
               "field": "prices.USD.input.standard",
               "official": null,
-              "reference": 0.4,
+              "reference": 0.276,
               "status": "missing"
             },
             {
               "field": "prices.USD.input.cacheHit",
               "official": null,
-              "reference": 0.08,
+              "reference": 0.056,
               "status": "missing"
             },
             {
               "field": "prices.USD.output",
               "official": null,
-              "reference": 1.6,
+              "reference": 1.101,
               "status": "missing"
             }
           ]

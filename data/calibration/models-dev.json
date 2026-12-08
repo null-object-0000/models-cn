@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-08T03:00:47.695Z",
-    "lastAttemptAt": "2026-12-08T03:00:47.695Z",
+    "lastSuccessfulAt": "2026-12-08T19:34:33.902Z",
+    "lastAttemptAt": "2026-12-08T19:34:33.902Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://models.dev/api.json",
-    "retrievedAt": "2026-12-08T03:00:47.695Z",
-    "contentHash": "sha256:8e1ffbbaba8540de9f3af8bda18eb89688441538b63a37f33f2695cd5c58dce2"
+    "retrievedAt": "2026-12-08T19:34:33.902Z",
+    "contentHash": "sha256:4cb5ee83afc969dca2178505f642d837b5520a0a2fc5ab3ad477eaadfab2555b"
   },
   "models": [
     {
@@ -3245,19 +3245,19 @@
         {
           "field": "prices.USD.input.standard",
           "official": null,
-          "reference": 0.15,
+          "reference": 0.113,
           "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
           "official": null,
-          "reference": 0.016,
+          "reference": 0.014,
           "status": "missing"
         },
         {
           "field": "prices.USD.output",
           "official": null,
-          "reference": 0.47,
+          "reference": 0.382,
           "status": "missing"
         }
       ]
@@ -3327,19 +3327,19 @@
         {
           "field": "prices.USD.input.standard",
           "official": null,
-          "reference": 0.4,
+          "reference": 0.276,
           "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
           "official": null,
-          "reference": 0.08,
+          "reference": 0.056,
           "status": "missing"
         },
         {
           "field": "prices.USD.output",
           "official": null,
-          "reference": 1.6,
+          "reference": 1.101,
           "status": "missing"
         }
       ]
