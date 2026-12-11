@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-08T19:34:33.902Z",
-    "lastAttemptAt": "2026-12-08T19:34:33.902Z",
+    "lastSuccessfulAt": "2026-12-11T00:15:32.047Z",
+    "lastAttemptAt": "2026-12-11T00:15:32.047Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://models.dev/api.json",
-    "retrievedAt": "2026-12-08T19:34:33.902Z",
-    "contentHash": "sha256:4cb5ee83afc969dca2178505f642d837b5520a0a2fc5ab3ad477eaadfab2555b"
+    "retrievedAt": "2026-12-11T00:15:32.047Z",
+    "contentHash": "sha256:0c5f16aaa3dbd045d21b2ddd46dc1c9861bd904b03de9c1bc5a90b2c4f3f4a66"
   },
   "models": [
     {
@@ -970,13 +970,13 @@
       "referenceProvider": "zai",
       "referenceModel": "glm-5.2",
       "referenceUrl": "https://models.dev/models/zai/glm-5.2/",
-      "status": "mismatch",
+      "status": "match",
       "checks": [
         {
           "field": "createdAt",
           "official": "2026-06-16",
-          "reference": "2026-06-13",
-          "status": "mismatch"
+          "reference": "2026-06-16",
+          "status": "match"
         },
         {
           "field": "limits.contextTokens",
@@ -1131,7 +1131,7 @@
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-03-16",
+          "reference": "2026-03-15",
           "status": "missing"
         },
         {
@@ -1668,13 +1668,13 @@
       "referenceProvider": "zhipuai",
       "referenceModel": "glm-5.2",
       "referenceUrl": "https://models.dev/models/zhipuai/glm-5.2/",
-      "status": "mismatch",
+      "status": "partial",
       "checks": [
         {
           "field": "createdAt",
           "official": "2026-06-16",
-          "reference": "2026-06-13",
-          "status": "mismatch"
+          "reference": "2026-06-16",
+          "status": "match"
         },
         {
           "field": "limits.contextTokens",
@@ -2219,7 +2219,7 @@
         {
           "field": "createdAt",
           "official": "2026-03-15",
-          "reference": "2026-03-16",
+          "reference": "2026-03-15",
           "status": "match"
         },
         {
