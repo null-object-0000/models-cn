@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-08T19:34:11.418Z",
-    "lastAttemptAt": "2026-12-08T19:34:11.418Z",
+    "lastSuccessfulAt": "2026-12-11T00:15:08.773Z",
+    "lastAttemptAt": "2026-12-11T00:15:08.773Z",
     "consecutiveFailures": 0
   },
   "id": "moonshot-cn",

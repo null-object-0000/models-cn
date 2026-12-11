@@ -5,8 +5,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:11.396Z",
-        "lastAttemptAt": "2026-12-08T19:34:11.396Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:08.759Z",
+        "lastAttemptAt": "2026-12-11T00:15:08.759Z",
         "consecutiveFailures": 0
       },
       "id": "deepseek",
@@ -784,8 +784,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:11.409Z",
-        "lastAttemptAt": "2026-12-08T19:34:11.409Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:08.776Z",
+        "lastAttemptAt": "2026-12-11T00:15:08.776Z",
         "consecutiveFailures": 0
       },
       "id": "longcat",
@@ -1009,7 +1009,7 @@
           "url": "https://api.longcat.chat/openai/v1/models",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-12-08T19:34:11.409Z",
+          "retrievedAt": "2026-12-11T00:15:08.776Z",
           "contentHash": "sha256:96dbf4ff734727757ed7cdce2e8c06120acf1e687093374cd1f1510e4dd9cea4"
         },
         {
@@ -1025,8 +1025,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:11.418Z",
-        "lastAttemptAt": "2026-12-08T19:34:11.418Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:08.773Z",
+        "lastAttemptAt": "2026-12-11T00:15:08.773Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-cn",
@@ -1397,8 +1397,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:11.422Z",
-        "lastAttemptAt": "2026-12-08T19:34:11.422Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:08.781Z",
+        "lastAttemptAt": "2026-12-11T00:15:08.781Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-intl",
@@ -1769,8 +1769,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:11.423Z",
-        "lastAttemptAt": "2026-12-08T19:34:11.423Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:08.783Z",
+        "lastAttemptAt": "2026-12-11T00:15:08.783Z",
         "consecutiveFailures": 0
       },
       "id": "qwen-cn",
@@ -2484,16 +2484,16 @@
           "url": "https://www.qianwenai.com/models",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-12-08T19:34:11.423Z",
-          "contentHash": "sha256:2dcbae6acd3a223b8bbae9d5194a93c92e3f4db8a3ed5abc40fdc963f16d9e48"
+          "retrievedAt": "2026-12-11T00:15:08.783Z",
+          "contentHash": "sha256:7147a961eb416e4fd4eb78d9e490f168403845045dc896b6955f766b6e48f31b"
         },
         {
           "url": "https://www.qianwenai.com/models",
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-12-08T19:34:11.423Z",
-          "contentHash": "sha256:7adbd4ffb4ea456d8815cab734778e9e314ef0b4f64bfdca0a724050973aeae1"
+          "retrievedAt": "2026-12-11T00:15:08.783Z",
+          "contentHash": "sha256:bf6933c55e5e0d337e9afadc29a2231f9e7f73655ca8f019dad3ce4c9d6e5aba"
         }
       ]
     },
@@ -2511,8 +2511,8 @@
       },
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:11.432Z",
-        "lastAttemptAt": "2026-12-08T19:34:11.432Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:08.800Z",
+        "lastAttemptAt": "2026-12-11T00:15:08.800Z",
         "consecutiveFailures": 0
       },
       "models": [
@@ -2739,8 +2739,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:11.431Z",
-        "lastAttemptAt": "2026-12-08T19:34:11.431Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:08.792Z",
+        "lastAttemptAt": "2026-12-11T00:15:08.792Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -3748,8 +3748,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:11.432Z",
-        "lastAttemptAt": "2026-12-08T19:34:11.432Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:08.794Z",
+        "lastAttemptAt": "2026-12-11T00:15:08.794Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -4610,8 +4610,8 @@
       "provider": "deepseek",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:34.505Z",
-        "lastAttemptAt": "2026-12-08T19:34:34.505Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:32.677Z",
+        "lastAttemptAt": "2026-12-11T00:15:32.677Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4650,8 +4650,8 @@
       "provider": "longcat",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:35.037Z",
-        "lastAttemptAt": "2026-12-08T19:34:35.037Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:33.409Z",
+        "lastAttemptAt": "2026-12-11T00:15:33.409Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4701,8 +4701,8 @@
       "provider": "moonshot-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:35.342Z",
-        "lastAttemptAt": "2026-12-08T19:34:35.342Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:33.750Z",
+        "lastAttemptAt": "2026-12-11T00:15:33.750Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4759,8 +4759,8 @@
       "provider": "moonshot-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:36.640Z",
-        "lastAttemptAt": "2026-12-08T19:34:36.640Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:35.198Z",
+        "lastAttemptAt": "2026-12-11T00:15:35.198Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4817,8 +4817,8 @@
       "provider": "zhipu-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:36.909Z",
-        "lastAttemptAt": "2026-12-08T19:34:36.909Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:35.568Z",
+        "lastAttemptAt": "2026-12-11T00:15:35.568Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4915,8 +4915,8 @@
       "provider": "zhipu-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:37.266Z",
-        "lastAttemptAt": "2026-12-08T19:34:37.266Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:36.272Z",
+        "lastAttemptAt": "2026-12-11T00:15:36.272Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -5013,14 +5013,14 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-08T19:34:33.902Z",
-        "lastAttemptAt": "2026-12-08T19:34:33.902Z",
+        "lastSuccessfulAt": "2026-12-11T00:15:32.047Z",
+        "lastAttemptAt": "2026-12-11T00:15:32.047Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://models.dev/api.json",
-        "retrievedAt": "2026-12-08T19:34:33.902Z",
-        "contentHash": "sha256:4cb5ee83afc969dca2178505f642d837b5520a0a2fc5ab3ad477eaadfab2555b"
+        "retrievedAt": "2026-12-11T00:15:32.047Z",
+        "contentHash": "sha256:0c5f16aaa3dbd045d21b2ddd46dc1c9861bd904b03de9c1bc5a90b2c4f3f4a66"
       },
       "models": [
         {
@@ -5981,13 +5981,13 @@
           "referenceProvider": "zai",
           "referenceModel": "glm-5.2",
           "referenceUrl": "https://models.dev/models/zai/glm-5.2/",
-          "status": "mismatch",
+          "status": "match",
           "checks": [
             {
               "field": "createdAt",
               "official": "2026-06-16",
-              "reference": "2026-06-13",
-              "status": "mismatch"
+              "reference": "2026-06-16",
+              "status": "match"
             },
             {
               "field": "limits.contextTokens",
@@ -6142,7 +6142,7 @@
             {
               "field": "createdAt",
               "official": null,
-              "reference": "2026-03-16",
+              "reference": "2026-03-15",
               "status": "missing"
             },
             {
@@ -6679,13 +6679,13 @@
           "referenceProvider": "zhipuai",
           "referenceModel": "glm-5.2",
           "referenceUrl": "https://models.dev/models/zhipuai/glm-5.2/",
-          "status": "mismatch",
+          "status": "partial",
           "checks": [
             {
               "field": "createdAt",
               "official": "2026-06-16",
-              "reference": "2026-06-13",
-              "status": "mismatch"
+              "reference": "2026-06-16",
+              "status": "match"
             },
             {
               "field": "limits.contextTokens",
@@ -7230,7 +7230,7 @@
             {
               "field": "createdAt",
               "official": "2026-03-15",
-              "reference": "2026-03-16",
+              "reference": "2026-03-15",
               "status": "match"
             },
             {
