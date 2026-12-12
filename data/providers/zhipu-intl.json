@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-11T00:15:08.794Z",
-    "lastAttemptAt": "2026-12-11T00:15:08.794Z",
+    "lastSuccessfulAt": "2026-12-12T15:37:56.006Z",
+    "lastAttemptAt": "2026-12-12T15:37:56.006Z",
     "consecutiveFailures": 0,
     "warnings": [
       {
@@ -831,8 +831,8 @@
       "kind": "pricing",
       "locale": "en",
       "currency": "USD",
-      "retrievedAt": "2026-12-02T04:42:07.178Z",
-      "contentHash": "sha256:9fba464f60b86b9fdd98716b8a4ac1dda7b400ac89f4615ba75be03cb41998fa"
+      "retrievedAt": "2026-12-12T15:37:56.006Z",
+      "contentHash": "sha256:7689426d1971725406cc2f926736569e2997df2ba36a4c7fd9612b991df089c8"
     },
     {
       "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview.md",

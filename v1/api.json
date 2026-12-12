@@ -5,8 +5,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:08.759Z",
-        "lastAttemptAt": "2026-12-11T00:15:08.759Z",
+        "lastSuccessfulAt": "2026-12-12T15:37:55.969Z",
+        "lastAttemptAt": "2026-12-12T15:37:55.969Z",
         "consecutiveFailures": 0
       },
       "id": "deepseek",
@@ -784,8 +784,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:08.776Z",
-        "lastAttemptAt": "2026-12-11T00:15:08.776Z",
+        "lastSuccessfulAt": "2026-12-12T15:37:56.014Z",
+        "lastAttemptAt": "2026-12-12T15:37:56.014Z",
         "consecutiveFailures": 0
       },
       "id": "longcat",
@@ -1009,7 +1009,7 @@
           "url": "https://api.longcat.chat/openai/v1/models",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-12-11T00:15:08.776Z",
+          "retrievedAt": "2026-12-12T15:37:56.014Z",
           "contentHash": "sha256:96dbf4ff734727757ed7cdce2e8c06120acf1e687093374cd1f1510e4dd9cea4"
         },
         {
@@ -1025,8 +1025,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:08.773Z",
-        "lastAttemptAt": "2026-12-11T00:15:08.773Z",
+        "lastSuccessfulAt": "2026-12-12T15:37:56.019Z",
+        "lastAttemptAt": "2026-12-12T15:37:56.019Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-cn",
@@ -1381,15 +1381,15 @@
           "url": "https://platform.kimi.com/docs/api/models-overview",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-14T09:07:08.253Z",
-          "contentHash": "sha256:52774999655c2d542144e65f7583e9e194d3eab11caedffa34be5e9274e4f89f"
+          "retrievedAt": "2026-12-12T15:37:56.019Z",
+          "contentHash": "sha256:fc198c267f424594c00217d74a7cbb5114f31efb84ef77247486c333762a4790"
         },
         {
           "url": "https://platform.kimi.com/docs/guide/troubleshooting#kimi",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-14T09:07:08.253Z",
-          "contentHash": "sha256:10ff188f54bd460f6baae287051f8e8d2bb07f49ed787c164c84f87bbaa4c7ad"
+          "retrievedAt": "2026-12-12T15:37:56.019Z",
+          "contentHash": "sha256:5b7c46056f61b90b2150edc2e4b7be05f997565cc6935a67a01ebb95353792fd"
         }
       ]
     },
@@ -1397,8 +1397,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:08.781Z",
-        "lastAttemptAt": "2026-12-11T00:15:08.781Z",
+        "lastSuccessfulAt": "2026-12-12T15:37:56.001Z",
+        "lastAttemptAt": "2026-12-12T15:37:56.001Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-intl",
@@ -1753,15 +1753,15 @@
           "url": "https://platform.kimi.ai/docs/api/models-overview",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-11-14T09:07:08.258Z",
-          "contentHash": "sha256:9b4334e9013609811292cd23c4b08576f29d62337e0fe1bbe7c88fd6d69b7540"
+          "retrievedAt": "2026-12-12T15:37:56.001Z",
+          "contentHash": "sha256:8aa124bb168a2b44e0fb76b7ecba0d511814fbd2f78036a52c3cc7fdf9cae22f"
         },
         {
           "url": "https://platform.kimi.ai/docs/guide/troubleshooting#kimi",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-11-14T09:07:08.258Z",
-          "contentHash": "sha256:c6ad4fc6790ced94a254c96d93a3d589d70ef76c14ff3fe0fa38c9924e28bff1"
+          "retrievedAt": "2026-12-12T15:37:56.001Z",
+          "contentHash": "sha256:c37460f8ce4a6cfb19f0136263284ca1b203a4a15e9dc514707fdb7d5987b1da"
         }
       ]
     },
@@ -1769,8 +1769,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:08.783Z",
-        "lastAttemptAt": "2026-12-11T00:15:08.783Z",
+        "lastSuccessfulAt": "2026-12-12T15:37:55.986Z",
+        "lastAttemptAt": "2026-12-12T15:37:55.986Z",
         "consecutiveFailures": 0
       },
       "id": "qwen-cn",
@@ -2484,16 +2484,16 @@
           "url": "https://www.qianwenai.com/models",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-12-11T00:15:08.783Z",
-          "contentHash": "sha256:7147a961eb416e4fd4eb78d9e490f168403845045dc896b6955f766b6e48f31b"
+          "retrievedAt": "2026-12-12T15:37:55.986Z",
+          "contentHash": "sha256:304d7e3c8aaa35ff4a7a5401dec4da5c9cc245380cfa0e452c5af1943ea99fdb"
         },
         {
           "url": "https://www.qianwenai.com/models",
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-12-11T00:15:08.783Z",
-          "contentHash": "sha256:bf6933c55e5e0d337e9afadc29a2231f9e7f73655ca8f019dad3ce4c9d6e5aba"
+          "retrievedAt": "2026-12-12T15:37:55.986Z",
+          "contentHash": "sha256:7a363bcb4792c19eaace455fc082e6fc532a43e3e2a8ab66c0915b156a11f61d"
         }
       ]
     },
@@ -2511,8 +2511,8 @@
       },
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:08.800Z",
-        "lastAttemptAt": "2026-12-11T00:15:08.800Z",
+        "lastSuccessfulAt": "2026-12-12T15:37:56.008Z",
+        "lastAttemptAt": "2026-12-12T15:37:56.008Z",
         "consecutiveFailures": 0
       },
       "models": [
@@ -2739,8 +2739,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:08.792Z",
-        "lastAttemptAt": "2026-12-11T00:15:08.792Z",
+        "lastSuccessfulAt": "2026-12-12T15:37:55.999Z",
+        "lastAttemptAt": "2026-12-12T15:37:55.999Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -3748,8 +3748,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:08.794Z",
-        "lastAttemptAt": "2026-12-11T00:15:08.794Z",
+        "lastSuccessfulAt": "2026-12-12T15:37:56.006Z",
+        "lastAttemptAt": "2026-12-12T15:37:56.006Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -4577,8 +4577,8 @@
           "kind": "pricing",
           "locale": "en",
           "currency": "USD",
-          "retrievedAt": "2026-12-02T04:42:07.178Z",
-          "contentHash": "sha256:9fba464f60b86b9fdd98716b8a4ac1dda7b400ac89f4615ba75be03cb41998fa"
+          "retrievedAt": "2026-12-12T15:37:56.006Z",
+          "contentHash": "sha256:7689426d1971725406cc2f926736569e2997df2ba36a4c7fd9612b991df089c8"
         },
         {
           "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview.md",
@@ -4610,8 +4610,8 @@
       "provider": "deepseek",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:32.677Z",
-        "lastAttemptAt": "2026-12-11T00:15:32.677Z",
+        "lastSuccessfulAt": "2026-12-12T15:38:22.151Z",
+        "lastAttemptAt": "2026-12-12T15:38:22.151Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4650,8 +4650,8 @@
       "provider": "longcat",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:33.409Z",
-        "lastAttemptAt": "2026-12-11T00:15:33.409Z",
+        "lastSuccessfulAt": "2026-12-12T15:38:22.765Z",
+        "lastAttemptAt": "2026-12-12T15:38:22.765Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4701,8 +4701,8 @@
       "provider": "moonshot-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:33.750Z",
-        "lastAttemptAt": "2026-12-11T00:15:33.750Z",
+        "lastSuccessfulAt": "2026-12-12T15:38:23.120Z",
+        "lastAttemptAt": "2026-12-12T15:38:23.120Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4759,8 +4759,8 @@
       "provider": "moonshot-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:35.198Z",
-        "lastAttemptAt": "2026-12-11T00:15:35.198Z",
+        "lastSuccessfulAt": "2026-12-12T15:38:24.656Z",
+        "lastAttemptAt": "2026-12-12T15:38:24.656Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4817,8 +4817,8 @@
       "provider": "zhipu-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:35.568Z",
-        "lastAttemptAt": "2026-12-11T00:15:35.568Z",
+        "lastSuccessfulAt": "2026-12-12T15:38:25.163Z",
+        "lastAttemptAt": "2026-12-12T15:38:25.163Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4915,8 +4915,8 @@
       "provider": "zhipu-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:36.272Z",
-        "lastAttemptAt": "2026-12-11T00:15:36.272Z",
+        "lastSuccessfulAt": "2026-12-12T15:38:26.096Z",
+        "lastAttemptAt": "2026-12-12T15:38:26.096Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -5013,14 +5013,14 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-11T00:15:32.047Z",
-        "lastAttemptAt": "2026-12-11T00:15:32.047Z",
+        "lastSuccessfulAt": "2026-12-12T15:38:21.014Z",
+        "lastAttemptAt": "2026-12-12T15:38:21.014Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://models.dev/api.json",
-        "retrievedAt": "2026-12-11T00:15:32.047Z",
-        "contentHash": "sha256:0c5f16aaa3dbd045d21b2ddd46dc1c9861bd904b03de9c1bc5a90b2c4f3f4a66"
+        "retrievedAt": "2026-12-12T15:38:21.014Z",
+        "contentHash": "sha256:7f5d06f5102839a8f244cb723633577ce6182e87e73cd01944f1e18e79f105ef"
       },
       "models": [
         {
@@ -8884,84 +8884,6 @@
               "reference": [
                 "text",
                 "image"
-              ],
-              "status": "match"
-            },
-            {
-              "field": "capabilities.outputModalities",
-              "official": [
-                "text"
-              ],
-              "reference": [
-                "text"
-              ],
-              "status": "match"
-            },
-            {
-              "field": "prices.USD.input.standard",
-              "official": null,
-              "reference": 0.834,
-              "status": "missing"
-            },
-            {
-              "field": "prices.USD.input.cacheHit",
-              "official": null,
-              "reference": 0.042,
-              "status": "missing"
-            },
-            {
-              "field": "prices.USD.output",
-              "official": null,
-              "reference": 2.501,
-              "status": "missing"
-            }
-          ]
-        },
-        {
-          "provider": "tencent-hunyuan",
-          "model": "hy4-preview",
-          "referenceProvider": "tencent-tokenhub",
-          "referenceModel": "hy4-preview",
-          "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy4-preview/",
-          "status": "partial",
-          "checks": [
-            {
-              "field": "createdAt",
-              "official": "2026-08-28",
-              "reference": "2026-08-28",
-              "status": "match"
-            },
-            {
-              "field": "limits.contextTokens",
-              "official": 1048576,
-              "reference": 1048576,
-              "status": "match"
-            },
-            {
-              "field": "limits.maxOutputTokens",
-              "official": 65536,
-              "reference": 65536,
-              "status": "match"
-            },
-            {
-              "field": "capabilities.thinking",
-              "official": true,
-              "reference": true,
-              "status": "match"
-            },
-            {
-              "field": "capabilities.toolCalls",
-              "official": true,
-              "reference": true,
-              "status": "match"
-            },
-            {
-              "field": "capabilities.inputModalities",
-              "official": [
-                "text"
-              ],
-              "reference": [
-                "text"
               ],
               "status": "match"
             },
