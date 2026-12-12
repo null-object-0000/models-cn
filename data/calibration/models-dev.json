@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-11T00:15:32.047Z",
-    "lastAttemptAt": "2026-12-11T00:15:32.047Z",
+    "lastSuccessfulAt": "2026-12-12T15:38:21.014Z",
+    "lastAttemptAt": "2026-12-12T15:38:21.014Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://models.dev/api.json",
-    "retrievedAt": "2026-12-11T00:15:32.047Z",
-    "contentHash": "sha256:0c5f16aaa3dbd045d21b2ddd46dc1c9861bd904b03de9c1bc5a90b2c4f3f4a66"
+    "retrievedAt": "2026-12-12T15:38:21.014Z",
+    "contentHash": "sha256:7f5d06f5102839a8f244cb723633577ce6182e87e73cd01944f1e18e79f105ef"
   },
   "models": [
     {
@@ -3873,84 +3873,6 @@
           "reference": [
             "text",
             "image"
-          ],
-          "status": "match"
-        },
-        {
-          "field": "capabilities.outputModalities",
-          "official": [
-            "text"
-          ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
-        },
-        {
-          "field": "prices.USD.input.standard",
-          "official": null,
-          "reference": 0.834,
-          "status": "missing"
-        },
-        {
-          "field": "prices.USD.input.cacheHit",
-          "official": null,
-          "reference": 0.042,
-          "status": "missing"
-        },
-        {
-          "field": "prices.USD.output",
-          "official": null,
-          "reference": 2.501,
-          "status": "missing"
-        }
-      ]
-    },
-    {
-      "provider": "tencent-hunyuan",
-      "model": "hy4-preview",
-      "referenceProvider": "tencent-tokenhub",
-      "referenceModel": "hy4-preview",
-      "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy4-preview/",
-      "status": "partial",
-      "checks": [
-        {
-          "field": "createdAt",
-          "official": "2026-08-28",
-          "reference": "2026-08-28",
-          "status": "match"
-        },
-        {
-          "field": "limits.contextTokens",
-          "official": 1048576,
-          "reference": 1048576,
-          "status": "match"
-        },
-        {
-          "field": "limits.maxOutputTokens",
-          "official": 65536,
-          "reference": 65536,
-          "status": "match"
-        },
-        {
-          "field": "capabilities.thinking",
-          "official": true,
-          "reference": true,
-          "status": "match"
-        },
-        {
-          "field": "capabilities.toolCalls",
-          "official": true,
-          "reference": true,
-          "status": "match"
-        },
-        {
-          "field": "capabilities.inputModalities",
-          "official": [
-            "text"
-          ],
-          "reference": [
-            "text"
           ],
           "status": "match"
         },
