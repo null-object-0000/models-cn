@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-12T15:38:21.014Z",
-    "lastAttemptAt": "2026-12-12T15:38:21.014Z",
+    "lastSuccessfulAt": "2026-12-14T15:43:56.454Z",
+    "lastAttemptAt": "2026-12-14T15:43:56.454Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://models.dev/api.json",
-    "retrievedAt": "2026-12-12T15:38:21.014Z",
-    "contentHash": "sha256:7f5d06f5102839a8f244cb723633577ce6182e87e73cd01944f1e18e79f105ef"
+    "retrievedAt": "2026-12-14T15:43:56.454Z",
+    "contentHash": "sha256:97d9612a12c0edcf7145f75d7d047232250ed0073cca74985ef737187f3ba895"
   },
   "models": [
     {
@@ -2461,7 +2461,7 @@
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-10-17",
+          "reference": "2026-12-14",
           "status": "missing"
         },
         {

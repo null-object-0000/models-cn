@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-12T15:37:56.019Z",
-    "lastAttemptAt": "2026-12-12T15:37:56.019Z",
+    "lastSuccessfulAt": "2026-12-14T15:43:25.806Z",
+    "lastAttemptAt": "2026-12-14T15:43:25.806Z",
     "consecutiveFailures": 0
   },
   "id": "moonshot-cn",
@@ -365,8 +365,8 @@
       "url": "https://platform.kimi.com/docs/guide/troubleshooting#kimi",
       "kind": "model-metadata",
       "locale": "zh-CN",
-      "retrievedAt": "2026-12-12T15:37:56.019Z",
-      "contentHash": "sha256:5b7c46056f61b90b2150edc2e4b7be05f997565cc6935a67a01ebb95353792fd"
+      "retrievedAt": "2026-12-14T15:43:25.806Z",
+      "contentHash": "sha256:ff03de876059d5b19d25f1c1b75a57aa669ca2c9f9ab56529c80811b70290b1c"
     }
   ]
 }
