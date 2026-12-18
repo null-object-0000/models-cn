@@ -3,34 +3,20 @@
   "provider": "longcat",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T13:58:03.688Z",
-    "lastAttemptAt": "2026-12-18T13:58:03.688Z",
+    "lastSuccessfulAt": "2026-12-18T14:13:31.665Z",
+    "lastAttemptAt": "2026-12-18T14:13:31.665Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://api.longcat.chat/openai/v1/models",
-    "retrievedAt": "2026-12-18T13:58:03.688Z",
-    "contentHash": "sha256:c761916e150546acf08edbb4db570c5d7a82e2b434d06349a7abc2b93e24e1d7"
+    "retrievedAt": "2026-12-18T14:13:31.665Z",
+    "contentHash": "sha256:f38bd9795726bad5eca0722e83357a462c43f8178d0fb57773e1a7cb7ffafcfb"
   },
   "models": [
-    {
-      "id": "LongCat-2.0",
-      "ownedBy": "LongCat",
-      "displayName": "LongCat-2.0",
-      "contextTokens": 1048576,
-      "maxOutputTokens": 131072
-    },
     {
       "id": "LongCat-2.5",
       "ownedBy": "LongCat",
       "displayName": "LongCat-2.5",
-      "contextTokens": 1048576,
-      "maxOutputTokens": 262144
-    },
-    {
-      "id": "LongCat-2.5-Preview",
-      "ownedBy": "LongCat",
-      "displayName": "LongCat-2.5-Preview",
       "contextTokens": 1048576,
       "maxOutputTokens": 262144
     },
@@ -45,12 +31,10 @@
   "comparison": {
     "status": "mismatch",
     "pricedAndListed": [
-      "LongCat-2.0",
       "LongCat-2.5"
     ],
     "aliasesAndListed": [],
     "listedWithoutPricing": [
-      "LongCat-2.5-Preview",
       "LongCat-2.6-Flash-Preview"
     ],
     "pricedButNotListed": [],

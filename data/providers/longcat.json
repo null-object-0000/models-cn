@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T13:57:25.245Z",
-    "lastAttemptAt": "2026-12-18T13:57:25.245Z",
+    "lastSuccessfulAt": "2026-12-18T14:13:04.004Z",
+    "lastAttemptAt": "2026-12-18T14:13:04.004Z",
     "consecutiveFailures": 0
   },
   "id": "longcat",
@@ -18,90 +18,6 @@
     "anthropic": "https://api.longcat.chat/anthropic"
   },
   "models": [
-    {
-      "id": "LongCat-2.0",
-      "name": "LongCat-2.0",
-      "createdAt": "2026-03-12T16:00:00.000Z",
-      "tokenizer": "Other",
-      "aliases": [],
-      "capabilities": {
-        "thinking": true,
-        "toolCalls": true,
-        "inputModalities": [
-          "text"
-        ],
-        "outputModalities": [
-          "text"
-        ],
-        "supportedParameters": [
-          "max_tokens",
-          "temperature",
-          "top_p",
-          "stream",
-          "tools",
-          "tool_choice",
-          "thinking"
-        ]
-      },
-      "limits": {
-        "contextTokens": 1048576,
-        "maxOutputTokens": 131072
-      },
-      "prices": [
-        {
-          "market": "china",
-          "currency": "CNY",
-          "unit": "1M_tokens",
-          "rateType": "standard",
-          "input": {
-            "cacheHit": 0.1,
-            "standard": 5
-          },
-          "output": 20,
-          "sourceUrl": "https://longcat.chat/platform/docs/zh/pricing/long-cat-2.0",
-          "validFrom": "2026-07-22T03:33:15.688Z"
-        },
-        {
-          "market": "china",
-          "currency": "CNY",
-          "unit": "1M_tokens",
-          "rateType": "promotional",
-          "input": {
-            "cacheHit": 0.04,
-            "standard": 2
-          },
-          "output": 8,
-          "sourceUrl": "https://longcat.chat/platform/docs/zh/pricing/long-cat-2.0",
-          "validFrom": "2026-07-22T03:33:15.688Z"
-        },
-        {
-          "market": "international",
-          "currency": "USD",
-          "unit": "1M_tokens",
-          "rateType": "standard",
-          "input": {
-            "cacheHit": 0.015,
-            "standard": 0.75
-          },
-          "output": 2.95,
-          "sourceUrl": "https://longcat.chat/platform/docs/pricing/long-cat-2.0",
-          "validFrom": "2026-07-22T03:33:15.688Z"
-        },
-        {
-          "market": "international",
-          "currency": "USD",
-          "unit": "1M_tokens",
-          "rateType": "promotional",
-          "input": {
-            "cacheHit": 0.006,
-            "standard": 0.3
-          },
-          "output": 1.2,
-          "sourceUrl": "https://longcat.chat/platform/docs/pricing/long-cat-2.0",
-          "validFrom": "2026-07-22T03:33:15.688Z"
-        }
-      ]
-    },
     {
       "id": "LongCat-2.5",
       "name": "LongCat-2.5",
@@ -203,20 +119,6 @@
       "contentHash": "sha256:9144d6d04e88f677ea6dd932264bbcb76aa4d20c7b342ca8e81a5ae26502aced"
     },
     {
-      "url": "https://api.longcat.chat/openai/v1/models/LongCat-2.0",
-      "kind": "model-metadata",
-      "locale": "en",
-      "retrievedAt": "2026-07-22T03:54:28.935Z",
-      "contentHash": "sha256:ebc0917bc2daf3eab9f936dd813e1db4568e97fdb0737e5dd923184d35c8545e"
-    },
-    {
-      "url": "https://api.longcat.chat/openai/v1/models",
-      "kind": "model-metadata",
-      "locale": "en",
-      "retrievedAt": "2026-11-07T15:43:26.713Z",
-      "contentHash": "sha256:17aae6c6eb0e573dd4c12b1a229061f7df9f817a390324bbd2e958496cc525a5"
-    },
-    {
       "url": "https://api.longcat.chat/openai/v1/models/LongCat-2.5",
       "kind": "model-metadata",
       "locale": "en",
@@ -227,15 +129,15 @@
       "url": "https://api.longcat.chat/openai/v1/models",
       "kind": "model-metadata",
       "locale": "en",
-      "retrievedAt": "2026-12-18T13:57:25.245Z",
+      "retrievedAt": "2026-12-18T14:13:04.004Z",
       "contentHash": "sha256:96dbf4ff734727757ed7cdce2e8c06120acf1e687093374cd1f1510e4dd9cea4"
     },
     {
       "url": "https://longcat.chat/platform/docs/",
       "kind": "model-metadata",
       "locale": "en",
-      "retrievedAt": "2026-11-02T01:06:33.511Z",
-      "contentHash": "sha256:7a478b44f458b23a1edff52c5ec1fee83632f9d30311dcb04ede8e0fe3358f05"
+      "retrievedAt": "2026-12-18T14:13:04.004Z",
+      "contentHash": "sha256:e2070da29bace90192bd0ece5bf52a8009f045f1e9f23b2f673ba7a4064b1d6c"
     }
   ]
 }
