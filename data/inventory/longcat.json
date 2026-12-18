@@ -3,14 +3,14 @@
   "provider": "longcat",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-14T15:43:57.665Z",
-    "lastAttemptAt": "2026-12-14T15:43:57.665Z",
+    "lastSuccessfulAt": "2026-12-18T13:58:03.688Z",
+    "lastAttemptAt": "2026-12-18T13:58:03.688Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://api.longcat.chat/openai/v1/models",
-    "retrievedAt": "2026-11-02T01:06:58.767Z",
-    "contentHash": "sha256:fafb9191390795b38b22a6027725e961716c89490e683c4de49c4990bd72049b"
+    "retrievedAt": "2026-12-18T13:58:03.688Z",
+    "contentHash": "sha256:c761916e150546acf08edbb4db570c5d7a82e2b434d06349a7abc2b93e24e1d7"
   },
   "models": [
     {
@@ -33,6 +33,13 @@
       "displayName": "LongCat-2.5-Preview",
       "contextTokens": 1048576,
       "maxOutputTokens": 262144
+    },
+    {
+      "id": "LongCat-2.6-Flash-Preview",
+      "ownedBy": "LongCat",
+      "displayName": "LongCat-2.6-Flash-Preview",
+      "contextTokens": 1048576,
+      "maxOutputTokens": 262144
     }
   ],
   "comparison": {
@@ -43,7 +50,8 @@
     ],
     "aliasesAndListed": [],
     "listedWithoutPricing": [
-      "LongCat-2.5-Preview"
+      "LongCat-2.5-Preview",
+      "LongCat-2.6-Flash-Preview"
     ],
     "pricedButNotListed": [],
     "activeAliasesNotListed": []
