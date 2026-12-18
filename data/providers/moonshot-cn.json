@@ -1,10 +1,11 @@
 {
   "schemaVersion": "1.0",
   "health": {
-    "status": "healthy",
+    "status": "error",
     "lastSuccessfulAt": "2026-12-18T14:13:04.011Z",
-    "lastAttemptAt": "2026-12-18T14:13:04.011Z",
-    "consecutiveFailures": 0
+    "lastAttemptAt": "2026-12-18T16:12:43.608Z",
+    "consecutiveFailures": 1,
+    "message": "Kimi pricing failed for https://platform.kimi.com/docs/pricing/chat; RSC: TimeoutError: The operation was aborted due to timeout; markdown: Error: Kimi markdown contains an empty pricing shell; RSC data is required"
   },
   "id": "moonshot-cn",
   "name": "Kimi China",
