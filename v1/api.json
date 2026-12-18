@@ -5,8 +5,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:57:25.232Z",
-        "lastAttemptAt": "2026-12-18T13:57:25.232Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:03.986Z",
+        "lastAttemptAt": "2026-12-18T14:13:03.986Z",
         "consecutiveFailures": 0
       },
       "id": "deepseek",
@@ -784,8 +784,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:57:25.245Z",
-        "lastAttemptAt": "2026-12-18T13:57:25.245Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:04.004Z",
+        "lastAttemptAt": "2026-12-18T14:13:04.004Z",
         "consecutiveFailures": 0
       },
       "id": "longcat",
@@ -800,90 +800,6 @@
         "anthropic": "https://api.longcat.chat/anthropic"
       },
       "models": [
-        {
-          "id": "LongCat-2.0",
-          "name": "LongCat-2.0",
-          "createdAt": "2026-03-12T16:00:00.000Z",
-          "tokenizer": "Other",
-          "aliases": [],
-          "capabilities": {
-            "thinking": true,
-            "toolCalls": true,
-            "inputModalities": [
-              "text"
-            ],
-            "outputModalities": [
-              "text"
-            ],
-            "supportedParameters": [
-              "max_tokens",
-              "temperature",
-              "top_p",
-              "stream",
-              "tools",
-              "tool_choice",
-              "thinking"
-            ]
-          },
-          "limits": {
-            "contextTokens": 1048576,
-            "maxOutputTokens": 131072
-          },
-          "prices": [
-            {
-              "market": "china",
-              "currency": "CNY",
-              "unit": "1M_tokens",
-              "rateType": "standard",
-              "input": {
-                "cacheHit": 0.1,
-                "standard": 5
-              },
-              "output": 20,
-              "sourceUrl": "https://longcat.chat/platform/docs/zh/pricing/long-cat-2.0",
-              "validFrom": "2026-07-22T03:33:15.688Z"
-            },
-            {
-              "market": "china",
-              "currency": "CNY",
-              "unit": "1M_tokens",
-              "rateType": "promotional",
-              "input": {
-                "cacheHit": 0.04,
-                "standard": 2
-              },
-              "output": 8,
-              "sourceUrl": "https://longcat.chat/platform/docs/zh/pricing/long-cat-2.0",
-              "validFrom": "2026-07-22T03:33:15.688Z"
-            },
-            {
-              "market": "international",
-              "currency": "USD",
-              "unit": "1M_tokens",
-              "rateType": "standard",
-              "input": {
-                "cacheHit": 0.015,
-                "standard": 0.75
-              },
-              "output": 2.95,
-              "sourceUrl": "https://longcat.chat/platform/docs/pricing/long-cat-2.0",
-              "validFrom": "2026-07-22T03:33:15.688Z"
-            },
-            {
-              "market": "international",
-              "currency": "USD",
-              "unit": "1M_tokens",
-              "rateType": "promotional",
-              "input": {
-                "cacheHit": 0.006,
-                "standard": 0.3
-              },
-              "output": 1.2,
-              "sourceUrl": "https://longcat.chat/platform/docs/pricing/long-cat-2.0",
-              "validFrom": "2026-07-22T03:33:15.688Z"
-            }
-          ]
-        },
         {
           "id": "LongCat-2.5",
           "name": "LongCat-2.5",
@@ -985,20 +901,6 @@
           "contentHash": "sha256:9144d6d04e88f677ea6dd932264bbcb76aa4d20c7b342ca8e81a5ae26502aced"
         },
         {
-          "url": "https://api.longcat.chat/openai/v1/models/LongCat-2.0",
-          "kind": "model-metadata",
-          "locale": "en",
-          "retrievedAt": "2026-07-22T03:54:28.935Z",
-          "contentHash": "sha256:ebc0917bc2daf3eab9f936dd813e1db4568e97fdb0737e5dd923184d35c8545e"
-        },
-        {
-          "url": "https://api.longcat.chat/openai/v1/models",
-          "kind": "model-metadata",
-          "locale": "en",
-          "retrievedAt": "2026-11-07T15:43:26.713Z",
-          "contentHash": "sha256:17aae6c6eb0e573dd4c12b1a229061f7df9f817a390324bbd2e958496cc525a5"
-        },
-        {
           "url": "https://api.longcat.chat/openai/v1/models/LongCat-2.5",
           "kind": "model-metadata",
           "locale": "en",
@@ -1009,15 +911,15 @@
           "url": "https://api.longcat.chat/openai/v1/models",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-12-18T13:57:25.245Z",
+          "retrievedAt": "2026-12-18T14:13:04.004Z",
           "contentHash": "sha256:96dbf4ff734727757ed7cdce2e8c06120acf1e687093374cd1f1510e4dd9cea4"
         },
         {
           "url": "https://longcat.chat/platform/docs/",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-11-02T01:06:33.511Z",
-          "contentHash": "sha256:7a478b44f458b23a1edff52c5ec1fee83632f9d30311dcb04ede8e0fe3358f05"
+          "retrievedAt": "2026-12-18T14:13:04.004Z",
+          "contentHash": "sha256:e2070da29bace90192bd0ece5bf52a8009f045f1e9f23b2f673ba7a4064b1d6c"
         }
       ]
     },
@@ -1025,8 +927,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:57:25.251Z",
-        "lastAttemptAt": "2026-12-18T13:57:25.251Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:04.011Z",
+        "lastAttemptAt": "2026-12-18T14:13:04.011Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-cn",
@@ -1397,8 +1299,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:57:25.254Z",
-        "lastAttemptAt": "2026-12-18T13:57:25.254Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:04.015Z",
+        "lastAttemptAt": "2026-12-18T14:13:04.015Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-intl",
@@ -1769,8 +1671,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:57:25.256Z",
-        "lastAttemptAt": "2026-12-18T13:57:25.256Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:04.017Z",
+        "lastAttemptAt": "2026-12-18T14:13:04.017Z",
         "consecutiveFailures": 0
       },
       "id": "qwen-cn",
@@ -2492,7 +2394,7 @@
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-12-18T13:57:25.256Z",
+          "retrievedAt": "2026-12-18T14:13:04.017Z",
           "contentHash": "sha256:05ea2f73c1ddd4258741d2f9ee05217075a3f4f9a5197e79849234a6370c04ca"
         }
       ]
@@ -2511,8 +2413,8 @@
       },
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:57:25.266Z",
-        "lastAttemptAt": "2026-12-18T13:57:25.266Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:04.032Z",
+        "lastAttemptAt": "2026-12-18T14:13:04.032Z",
         "consecutiveFailures": 0
       },
       "models": [
@@ -2739,8 +2641,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:57:25.265Z",
-        "lastAttemptAt": "2026-12-18T13:57:25.265Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:04.029Z",
+        "lastAttemptAt": "2026-12-18T14:13:04.029Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -3748,8 +3650,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:57:25.266Z",
-        "lastAttemptAt": "2026-12-18T13:57:25.266Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:04.031Z",
+        "lastAttemptAt": "2026-12-18T14:13:04.031Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -4610,8 +4512,8 @@
       "provider": "deepseek",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:58:03.260Z",
-        "lastAttemptAt": "2026-12-18T13:58:03.260Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:31.142Z",
+        "lastAttemptAt": "2026-12-18T14:13:31.142Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4650,34 +4552,20 @@
       "provider": "longcat",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:58:03.688Z",
-        "lastAttemptAt": "2026-12-18T13:58:03.688Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:31.665Z",
+        "lastAttemptAt": "2026-12-18T14:13:31.665Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://api.longcat.chat/openai/v1/models",
-        "retrievedAt": "2026-12-18T13:58:03.688Z",
-        "contentHash": "sha256:c761916e150546acf08edbb4db570c5d7a82e2b434d06349a7abc2b93e24e1d7"
+        "retrievedAt": "2026-12-18T14:13:31.665Z",
+        "contentHash": "sha256:f38bd9795726bad5eca0722e83357a462c43f8178d0fb57773e1a7cb7ffafcfb"
       },
       "models": [
-        {
-          "id": "LongCat-2.0",
-          "ownedBy": "LongCat",
-          "displayName": "LongCat-2.0",
-          "contextTokens": 1048576,
-          "maxOutputTokens": 131072
-        },
         {
           "id": "LongCat-2.5",
           "ownedBy": "LongCat",
           "displayName": "LongCat-2.5",
-          "contextTokens": 1048576,
-          "maxOutputTokens": 262144
-        },
-        {
-          "id": "LongCat-2.5-Preview",
-          "ownedBy": "LongCat",
-          "displayName": "LongCat-2.5-Preview",
           "contextTokens": 1048576,
           "maxOutputTokens": 262144
         },
@@ -4692,12 +4580,10 @@
       "comparison": {
         "status": "mismatch",
         "pricedAndListed": [
-          "LongCat-2.0",
           "LongCat-2.5"
         ],
         "aliasesAndListed": [],
         "listedWithoutPricing": [
-          "LongCat-2.5-Preview",
           "LongCat-2.6-Flash-Preview"
         ],
         "pricedButNotListed": [],
@@ -4709,8 +4595,8 @@
       "provider": "moonshot-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:58:04.271Z",
-        "lastAttemptAt": "2026-12-18T13:58:04.271Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:31.977Z",
+        "lastAttemptAt": "2026-12-18T14:13:31.977Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4767,8 +4653,8 @@
       "provider": "moonshot-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:58:05.657Z",
-        "lastAttemptAt": "2026-12-18T13:58:05.657Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:33.534Z",
+        "lastAttemptAt": "2026-12-18T14:13:33.534Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4825,8 +4711,8 @@
       "provider": "zhipu-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:58:06.101Z",
-        "lastAttemptAt": "2026-12-18T13:58:06.101Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:34.000Z",
+        "lastAttemptAt": "2026-12-18T14:13:34.000Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4923,8 +4809,8 @@
       "provider": "zhipu-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:58:06.887Z",
-        "lastAttemptAt": "2026-12-18T13:58:06.887Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:34.830Z",
+        "lastAttemptAt": "2026-12-18T14:13:34.830Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -5021,8 +4907,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T13:58:02.656Z",
-        "lastAttemptAt": "2026-12-18T13:58:02.656Z",
+        "lastSuccessfulAt": "2026-12-18T14:13:30.284Z",
+        "lastAttemptAt": "2026-12-18T14:13:30.284Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -5037,75 +4923,71 @@
           "referenceProvider": "longcat",
           "referenceModel": "LongCat-2.0",
           "referenceUrl": "https://models.dev/models/meituan/longcat-2.0/",
-          "status": "mismatch",
+          "status": "missing",
           "checks": [
             {
               "field": "createdAt",
-              "official": "2026-03-12",
+              "official": null,
               "reference": "2026-06-30",
-              "status": "mismatch"
+              "status": "missing"
             },
             {
               "field": "limits.contextTokens",
-              "official": 1048576,
+              "official": null,
               "reference": 1048576,
-              "status": "match"
+              "status": "missing"
             },
             {
               "field": "limits.maxOutputTokens",
-              "official": 131072,
+              "official": null,
               "reference": 131072,
-              "status": "match"
+              "status": "missing"
             },
             {
               "field": "capabilities.thinking",
-              "official": true,
+              "official": null,
               "reference": true,
-              "status": "match"
+              "status": "missing"
             },
             {
               "field": "capabilities.toolCalls",
-              "official": true,
+              "official": null,
               "reference": true,
-              "status": "match"
+              "status": "missing"
             },
             {
               "field": "capabilities.inputModalities",
-              "official": [
-                "text"
-              ],
+              "official": null,
               "reference": [
                 "text"
               ],
-              "status": "match"
+              "status": "missing"
             },
             {
               "field": "capabilities.outputModalities",
-              "official": [
-                "text"
-              ],
+              "official": null,
               "reference": [
                 "text"
               ],
-              "status": "match"
+              "status": "missing"
             },
             {
               "field": "prices.USD.input.standard",
-              "official": 0.75,
+              "official": null,
               "reference": 0.3,
-              "status": "mismatch"
+              "status": "missing"
             },
             {
               "field": "prices.USD.input.cacheHit",
-              "official": 0.015,
+              "official": null,
               "reference": 0.006,
-              "status": "mismatch"
+              "status": "missing"
             },
             {
               "field": "prices.USD.output",
-              "official": 2.95,
+              "official": null,
               "reference": 1.2,
-              "status": "mismatch"
+              "status": "missing"
             }
           ]
         },

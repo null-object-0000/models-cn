@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T13:58:02.656Z",
-    "lastAttemptAt": "2026-12-18T13:58:02.656Z",
+    "lastSuccessfulAt": "2026-12-18T14:13:30.284Z",
+    "lastAttemptAt": "2026-12-18T14:13:30.284Z",
     "consecutiveFailures": 0
   },
   "source": {
@@ -18,75 +18,71 @@
       "referenceProvider": "longcat",
       "referenceModel": "LongCat-2.0",
       "referenceUrl": "https://models.dev/models/meituan/longcat-2.0/",
-      "status": "mismatch",
+      "status": "missing",
       "checks": [
         {
           "field": "createdAt",
-          "official": "2026-03-12",
+          "official": null,
           "reference": "2026-06-30",
-          "status": "mismatch"
+          "status": "missing"
         },
         {
           "field": "limits.contextTokens",
-          "official": 1048576,
+          "official": null,
           "reference": 1048576,
-          "status": "match"
+          "status": "missing"
         },
         {
           "field": "limits.maxOutputTokens",
-          "official": 131072,
+          "official": null,
           "reference": 131072,
-          "status": "match"
+          "status": "missing"
         },
         {
           "field": "capabilities.thinking",
-          "official": true,
+          "official": null,
           "reference": true,
-          "status": "match"
+          "status": "missing"
         },
         {
           "field": "capabilities.toolCalls",
-          "official": true,
+          "official": null,
           "reference": true,
-          "status": "match"
+          "status": "missing"
         },
         {
           "field": "capabilities.inputModalities",
-          "official": [
-            "text"
-          ],
+          "official": null,
           "reference": [
             "text"
           ],
-          "status": "match"
+          "status": "missing"
         },
         {
           "field": "capabilities.outputModalities",
-          "official": [
-            "text"
-          ],
+          "official": null,
           "reference": [
             "text"
           ],
-          "status": "match"
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.standard",
-          "official": 0.75,
+          "official": null,
           "reference": 0.3,
-          "status": "mismatch"
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
-          "official": 0.015,
+          "official": null,
           "reference": 0.006,
-          "status": "mismatch"
+          "status": "missing"
         },
         {
           "field": "prices.USD.output",
-          "official": 2.95,
+          "official": null,
           "reference": 1.2,
-          "status": "mismatch"
+          "status": "missing"
         }
       ]
     },
