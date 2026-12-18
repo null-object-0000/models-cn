@@ -5,8 +5,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:25.787Z",
-        "lastAttemptAt": "2026-12-14T15:43:25.787Z",
+        "lastSuccessfulAt": "2026-12-18T13:57:25.232Z",
+        "lastAttemptAt": "2026-12-18T13:57:25.232Z",
         "consecutiveFailures": 0
       },
       "id": "deepseek",
@@ -784,8 +784,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:25.801Z",
-        "lastAttemptAt": "2026-12-14T15:43:25.801Z",
+        "lastSuccessfulAt": "2026-12-18T13:57:25.245Z",
+        "lastAttemptAt": "2026-12-18T13:57:25.245Z",
         "consecutiveFailures": 0
       },
       "id": "longcat",
@@ -1009,7 +1009,7 @@
           "url": "https://api.longcat.chat/openai/v1/models",
           "kind": "model-metadata",
           "locale": "en",
-          "retrievedAt": "2026-12-14T15:43:25.801Z",
+          "retrievedAt": "2026-12-18T13:57:25.245Z",
           "contentHash": "sha256:96dbf4ff734727757ed7cdce2e8c06120acf1e687093374cd1f1510e4dd9cea4"
         },
         {
@@ -1025,8 +1025,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:25.806Z",
-        "lastAttemptAt": "2026-12-14T15:43:25.806Z",
+        "lastSuccessfulAt": "2026-12-18T13:57:25.251Z",
+        "lastAttemptAt": "2026-12-18T13:57:25.251Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-cn",
@@ -1397,8 +1397,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:25.810Z",
-        "lastAttemptAt": "2026-12-14T15:43:25.810Z",
+        "lastSuccessfulAt": "2026-12-18T13:57:25.254Z",
+        "lastAttemptAt": "2026-12-18T13:57:25.254Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-intl",
@@ -1769,8 +1769,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:25.811Z",
-        "lastAttemptAt": "2026-12-14T15:43:25.811Z",
+        "lastSuccessfulAt": "2026-12-18T13:57:25.256Z",
+        "lastAttemptAt": "2026-12-18T13:57:25.256Z",
         "consecutiveFailures": 0
       },
       "id": "qwen-cn",
@@ -2484,16 +2484,16 @@
           "url": "https://www.qianwenai.com/models",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-12-14T15:43:25.811Z",
-          "contentHash": "sha256:e640fd221eecf3b581a8082656af1e2e28e590145aeffb45d205221af1fd1de1"
+          "retrievedAt": "2026-12-18T13:57:25.256Z",
+          "contentHash": "sha256:ca97563317c2dc6e6803341ef74d1d5313b3a930628b991d5da71c9b2c8208a8"
         },
         {
           "url": "https://www.qianwenai.com/models",
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-12-14T15:43:25.811Z",
-          "contentHash": "sha256:513e169a3ed0e0cfcd855d55dc9a60c854c9fee4f8ab3f00632ce92f1d609940"
+          "retrievedAt": "2026-12-18T13:57:25.256Z",
+          "contentHash": "sha256:05ea2f73c1ddd4258741d2f9ee05217075a3f4f9a5197e79849234a6370c04ca"
         }
       ]
     },
@@ -2511,8 +2511,8 @@
       },
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:25.825Z",
-        "lastAttemptAt": "2026-12-14T15:43:25.825Z",
+        "lastSuccessfulAt": "2026-12-18T13:57:25.266Z",
+        "lastAttemptAt": "2026-12-18T13:57:25.266Z",
         "consecutiveFailures": 0
       },
       "models": [
@@ -2739,8 +2739,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:25.822Z",
-        "lastAttemptAt": "2026-12-14T15:43:25.822Z",
+        "lastSuccessfulAt": "2026-12-18T13:57:25.265Z",
+        "lastAttemptAt": "2026-12-18T13:57:25.265Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -3748,8 +3748,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:25.824Z",
-        "lastAttemptAt": "2026-12-14T15:43:25.824Z",
+        "lastSuccessfulAt": "2026-12-18T13:57:25.266Z",
+        "lastAttemptAt": "2026-12-18T13:57:25.266Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -4610,8 +4610,8 @@
       "provider": "deepseek",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:57.108Z",
-        "lastAttemptAt": "2026-12-14T15:43:57.108Z",
+        "lastSuccessfulAt": "2026-12-18T13:58:03.260Z",
+        "lastAttemptAt": "2026-12-18T13:58:03.260Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4650,14 +4650,14 @@
       "provider": "longcat",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:57.665Z",
-        "lastAttemptAt": "2026-12-14T15:43:57.665Z",
+        "lastSuccessfulAt": "2026-12-18T13:58:03.688Z",
+        "lastAttemptAt": "2026-12-18T13:58:03.688Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://api.longcat.chat/openai/v1/models",
-        "retrievedAt": "2026-11-02T01:06:58.767Z",
-        "contentHash": "sha256:fafb9191390795b38b22a6027725e961716c89490e683c4de49c4990bd72049b"
+        "retrievedAt": "2026-12-18T13:58:03.688Z",
+        "contentHash": "sha256:c761916e150546acf08edbb4db570c5d7a82e2b434d06349a7abc2b93e24e1d7"
       },
       "models": [
         {
@@ -4680,6 +4680,13 @@
           "displayName": "LongCat-2.5-Preview",
           "contextTokens": 1048576,
           "maxOutputTokens": 262144
+        },
+        {
+          "id": "LongCat-2.6-Flash-Preview",
+          "ownedBy": "LongCat",
+          "displayName": "LongCat-2.6-Flash-Preview",
+          "contextTokens": 1048576,
+          "maxOutputTokens": 262144
         }
       ],
       "comparison": {
@@ -4690,7 +4697,8 @@
         ],
         "aliasesAndListed": [],
         "listedWithoutPricing": [
-          "LongCat-2.5-Preview"
+          "LongCat-2.5-Preview",
+          "LongCat-2.6-Flash-Preview"
         ],
         "pricedButNotListed": [],
         "activeAliasesNotListed": []
@@ -4701,8 +4709,8 @@
       "provider": "moonshot-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:58.025Z",
-        "lastAttemptAt": "2026-12-14T15:43:58.025Z",
+        "lastSuccessfulAt": "2026-12-18T13:58:04.271Z",
+        "lastAttemptAt": "2026-12-18T13:58:04.271Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4759,8 +4767,8 @@
       "provider": "moonshot-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:59.648Z",
-        "lastAttemptAt": "2026-12-14T15:43:59.648Z",
+        "lastSuccessfulAt": "2026-12-18T13:58:05.657Z",
+        "lastAttemptAt": "2026-12-18T13:58:05.657Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4817,8 +4825,8 @@
       "provider": "zhipu-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:44:00.121Z",
-        "lastAttemptAt": "2026-12-14T15:44:00.121Z",
+        "lastSuccessfulAt": "2026-12-18T13:58:06.101Z",
+        "lastAttemptAt": "2026-12-18T13:58:06.101Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4915,8 +4923,8 @@
       "provider": "zhipu-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:44:00.882Z",
-        "lastAttemptAt": "2026-12-14T15:44:00.882Z",
+        "lastSuccessfulAt": "2026-12-18T13:58:06.887Z",
+        "lastAttemptAt": "2026-12-18T13:58:06.887Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -5013,8 +5021,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-14T15:43:56.454Z",
-        "lastAttemptAt": "2026-12-14T15:43:56.454Z",
+        "lastSuccessfulAt": "2026-12-18T13:58:02.656Z",
+        "lastAttemptAt": "2026-12-18T13:58:02.656Z",
         "consecutiveFailures": 0
       },
       "source": {
