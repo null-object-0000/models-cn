@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T14:13:30.284Z",
-    "lastAttemptAt": "2026-12-18T14:13:30.284Z",
+    "lastSuccessfulAt": "2026-12-20T13:26:48.034Z",
+    "lastAttemptAt": "2026-12-20T13:26:48.034Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://models.dev/api.json",
-    "retrievedAt": "2026-12-14T15:43:56.454Z",
-    "contentHash": "sha256:97d9612a12c0edcf7145f75d7d047232250ed0073cca74985ef737187f3ba895"
+    "retrievedAt": "2026-12-20T13:26:48.034Z",
+    "contentHash": "sha256:d43b95932421115232a83556934f03dc5bbef60a3ab975ca4248169ab62890a9"
   },
   "models": [
     {

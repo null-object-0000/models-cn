@@ -5,8 +5,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:03.986Z",
-        "lastAttemptAt": "2026-12-18T14:13:03.986Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:17.919Z",
+        "lastAttemptAt": "2026-12-20T13:26:17.919Z",
         "consecutiveFailures": 0
       },
       "id": "deepseek",
@@ -784,8 +784,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.004Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.004Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:17.935Z",
+        "lastAttemptAt": "2026-12-20T13:26:17.935Z",
         "consecutiveFailures": 0
       },
       "id": "longcat",
@@ -897,8 +897,8 @@
           "url": "https://longcat.chat/platform/docs/zh/api/model",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-02T01:06:33.511Z",
-          "contentHash": "sha256:9144d6d04e88f677ea6dd932264bbcb76aa4d20c7b342ca8e81a5ae26502aced"
+          "retrievedAt": "2026-12-20T13:26:17.935Z",
+          "contentHash": "sha256:48079d97e151f01d8d90ab7abef78750d4a3c96409b6d4145fc53a9eccc754ab"
         },
         {
           "url": "https://api.longcat.chat/openai/v1/models/LongCat-2.5",
@@ -926,10 +926,11 @@
     {
       "schemaVersion": "1.0",
       "health": {
-        "status": "healthy",
+        "status": "error",
         "lastSuccessfulAt": "2026-12-18T14:13:04.011Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.011Z",
-        "consecutiveFailures": 0
+        "lastAttemptAt": "2026-12-20T13:26:47.947Z",
+        "consecutiveFailures": 1,
+        "message": "The operation was aborted due to timeout"
       },
       "id": "moonshot-cn",
       "name": "Kimi China",
@@ -1299,8 +1300,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.015Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.015Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:17.944Z",
+        "lastAttemptAt": "2026-12-20T13:26:17.944Z",
         "consecutiveFailures": 0
       },
       "id": "moonshot-intl",
@@ -1671,8 +1672,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.017Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.017Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:17.946Z",
+        "lastAttemptAt": "2026-12-20T13:26:17.946Z",
         "consecutiveFailures": 0
       },
       "id": "qwen-cn",
@@ -2394,7 +2395,7 @@
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-12-18T14:13:04.017Z",
+          "retrievedAt": "2026-12-20T13:26:17.946Z",
           "contentHash": "sha256:05ea2f73c1ddd4258741d2f9ee05217075a3f4f9a5197e79849234a6370c04ca"
         }
       ]
@@ -2413,8 +2414,8 @@
       },
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.032Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.032Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:17.963Z",
+        "lastAttemptAt": "2026-12-20T13:26:17.963Z",
         "consecutiveFailures": 0
       },
       "models": [
@@ -2641,8 +2642,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.029Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.029Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:17.961Z",
+        "lastAttemptAt": "2026-12-20T13:26:17.961Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -3650,8 +3651,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.031Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.031Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:17.967Z",
+        "lastAttemptAt": "2026-12-20T13:26:17.967Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -4512,8 +4513,8 @@
       "provider": "deepseek",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:31.142Z",
-        "lastAttemptAt": "2026-12-18T14:13:31.142Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:48.965Z",
+        "lastAttemptAt": "2026-12-20T13:26:48.965Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4552,8 +4553,8 @@
       "provider": "longcat",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:31.665Z",
-        "lastAttemptAt": "2026-12-18T14:13:31.665Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:49.381Z",
+        "lastAttemptAt": "2026-12-20T13:26:49.381Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4595,8 +4596,8 @@
       "provider": "moonshot-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:31.977Z",
-        "lastAttemptAt": "2026-12-18T14:13:31.977Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:49.827Z",
+        "lastAttemptAt": "2026-12-20T13:26:49.827Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4653,8 +4654,8 @@
       "provider": "moonshot-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:33.534Z",
-        "lastAttemptAt": "2026-12-18T14:13:33.534Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:51.049Z",
+        "lastAttemptAt": "2026-12-20T13:26:51.049Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4711,8 +4712,8 @@
       "provider": "zhipu-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:34.000Z",
-        "lastAttemptAt": "2026-12-18T14:13:34.000Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:51.413Z",
+        "lastAttemptAt": "2026-12-20T13:26:51.413Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4809,8 +4810,8 @@
       "provider": "zhipu-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:34.830Z",
-        "lastAttemptAt": "2026-12-18T14:13:34.830Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:52.138Z",
+        "lastAttemptAt": "2026-12-20T13:26:52.138Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4907,14 +4908,14 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:30.284Z",
-        "lastAttemptAt": "2026-12-18T14:13:30.284Z",
+        "lastSuccessfulAt": "2026-12-20T13:26:48.034Z",
+        "lastAttemptAt": "2026-12-20T13:26:48.034Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://models.dev/api.json",
-        "retrievedAt": "2026-12-14T15:43:56.454Z",
-        "contentHash": "sha256:97d9612a12c0edcf7145f75d7d047232250ed0073cca74985ef737187f3ba895"
+        "retrievedAt": "2026-12-20T13:26:48.034Z",
+        "contentHash": "sha256:d43b95932421115232a83556934f03dc5bbef60a3ab975ca4248169ab62890a9"
       },
       "models": [
         {
