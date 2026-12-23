@@ -5,8 +5,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:03.986Z",
-        "lastAttemptAt": "2026-12-18T14:13:03.986Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:19.838Z",
+        "lastAttemptAt": "2026-12-23T19:37:19.838Z",
         "consecutiveFailures": 0
       },
       "id": "deepseek",
@@ -784,8 +784,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.004Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.004Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:19.856Z",
+        "lastAttemptAt": "2026-12-23T19:37:19.856Z",
         "consecutiveFailures": 0
       },
       "id": "longcat",
@@ -897,8 +897,8 @@
           "url": "https://longcat.chat/platform/docs/zh/api/model",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-02T01:06:33.511Z",
-          "contentHash": "sha256:9144d6d04e88f677ea6dd932264bbcb76aa4d20c7b342ca8e81a5ae26502aced"
+          "retrievedAt": "2026-12-23T19:37:19.856Z",
+          "contentHash": "sha256:48079d97e151f01d8d90ab7abef78750d4a3c96409b6d4145fc53a9eccc754ab"
         },
         {
           "url": "https://api.longcat.chat/openai/v1/models/LongCat-2.5",
@@ -926,10 +926,11 @@
     {
       "schemaVersion": "1.0",
       "health": {
-        "status": "healthy",
+        "status": "error",
         "lastSuccessfulAt": "2026-12-18T14:13:04.011Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.011Z",
-        "consecutiveFailures": 0
+        "lastAttemptAt": "2026-12-23T19:37:22.333Z",
+        "consecutiveFailures": 1,
+        "message": "moonshot-cn/kimi-k3.2-flash has no capabilities — add curated fields to data/manual/capabilities.json or collect them from official sources"
       },
       "id": "moonshot-cn",
       "name": "Kimi China",
@@ -1298,10 +1299,11 @@
     {
       "schemaVersion": "1.0",
       "health": {
-        "status": "healthy",
+        "status": "error",
         "lastSuccessfulAt": "2026-12-18T14:13:04.015Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.015Z",
-        "consecutiveFailures": 0
+        "lastAttemptAt": "2026-12-23T19:37:21.158Z",
+        "consecutiveFailures": 1,
+        "message": "moonshot-intl/kimi-k3.2-flash has no capabilities — add curated fields to data/manual/capabilities.json or collect them from official sources"
       },
       "id": "moonshot-intl",
       "name": "Kimi International",
@@ -1671,8 +1673,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.017Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.017Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:19.870Z",
+        "lastAttemptAt": "2026-12-23T19:37:19.870Z",
         "consecutiveFailures": 0
       },
       "id": "qwen-cn",
@@ -2386,16 +2388,16 @@
           "url": "https://www.qianwenai.com/models",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-12-18T13:57:25.256Z",
-          "contentHash": "sha256:ca97563317c2dc6e6803341ef74d1d5313b3a930628b991d5da71c9b2c8208a8"
+          "retrievedAt": "2026-12-23T19:37:19.870Z",
+          "contentHash": "sha256:2aa86bd64917e265fc17f0a4a4e384d4f5d079a9c7c8b417769f1f3b61e1a701"
         },
         {
           "url": "https://www.qianwenai.com/models",
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-12-18T14:13:04.017Z",
-          "contentHash": "sha256:05ea2f73c1ddd4258741d2f9ee05217075a3f4f9a5197e79849234a6370c04ca"
+          "retrievedAt": "2026-12-23T19:37:19.870Z",
+          "contentHash": "sha256:17208f6386a4c13719e63f6e73b489fb98af7a2f657da3da8a7498bb74831cfb"
         }
       ]
     },
@@ -2413,8 +2415,8 @@
       },
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.032Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.032Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:19.905Z",
+        "lastAttemptAt": "2026-12-23T19:37:19.905Z",
         "consecutiveFailures": 0
       },
       "models": [
@@ -2514,55 +2516,6 @@
           ]
         },
         {
-          "id": "hy4-preview",
-          "name": "Hy4 preview（2026-12-07下线）",
-          "aliases": [],
-          "createdAt": "2026-08-28T05:57:52.000Z",
-          "createdAtSource": "release-notes",
-          "createdAtEvidence": {
-            "releaseNotesMentioned": true
-          },
-          "capabilitiesSource": "docs",
-          "capabilitiesEvidence": {
-            "sectionPresent": true,
-            "parsedFields": [
-              "inputModalities",
-              "outputModalities"
-            ],
-            "defaultedFields": []
-          },
-          "capabilities": {
-            "thinking": true,
-            "jsonOutput": true,
-            "toolCalls": true,
-            "inputModalities": [
-              "text"
-            ],
-            "outputModalities": [
-              "text"
-            ]
-          },
-          "limits": {
-            "contextTokens": 1048576,
-            "maxOutputTokens": 65536
-          },
-          "prices": [
-            {
-              "market": "china",
-              "currency": "CNY",
-              "unit": "1M_tokens",
-              "rateType": "standard",
-              "input": {
-                "standard": 6,
-                "cacheHit": 0.3
-              },
-              "output": 18,
-              "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055",
-              "validFrom": "2026-11-14T12:52:52.730Z"
-            }
-          ]
-        },
-        {
           "id": "hy3",
           "name": "Hy3",
           "aliases": [],
@@ -2618,15 +2571,15 @@
           "kind": "pricing",
           "locale": "zh-CN",
           "currency": "CNY",
-          "retrievedAt": "2026-11-16T08:01:45.459Z",
-          "contentHash": "sha256:4eebe417940eaf8e5da83e70ae80c6c449ed4a51d5c8fac12a6081b402b32f7f"
+          "retrievedAt": "2026-12-23T19:37:19.905Z",
+          "contentHash": "sha256:e40f7a88fe13aef8b90fc71a28bb14a4eef380b78a0d75331204dde84348b5c4"
         },
         {
           "url": "https://cloud.tencent.com/document/product/1823/130051",
           "kind": "model-metadata",
           "locale": "zh-CN",
-          "retrievedAt": "2026-11-16T08:01:45.459Z",
-          "contentHash": "sha256:e9b2b11dcfb8f48105919251fec0c433f55143f76e4c9f7d6d452ae8a2ad6694"
+          "retrievedAt": "2026-12-23T19:37:19.905Z",
+          "contentHash": "sha256:e93700373af9b479f7362a7a9c0c3c32ac2d834d40baede30c85a68fd240dd1f"
         },
         {
           "url": "https://api.hunyuan.tencent.com/api/blog/publicList",
@@ -2641,8 +2594,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.029Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.029Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:19.888Z",
+        "lastAttemptAt": "2026-12-23T19:37:19.888Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -3650,8 +3603,8 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:04.031Z",
-        "lastAttemptAt": "2026-12-18T14:13:04.031Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:19.902Z",
+        "lastAttemptAt": "2026-12-23T19:37:19.902Z",
         "consecutiveFailures": 0,
         "warnings": [
           {
@@ -4512,8 +4465,8 @@
       "provider": "deepseek",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:31.142Z",
-        "lastAttemptAt": "2026-12-18T14:13:31.142Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:42.747Z",
+        "lastAttemptAt": "2026-12-23T19:37:42.747Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4552,8 +4505,8 @@
       "provider": "longcat",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:31.665Z",
-        "lastAttemptAt": "2026-12-18T14:13:31.665Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:43.222Z",
+        "lastAttemptAt": "2026-12-23T19:37:43.222Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4595,8 +4548,8 @@
       "provider": "moonshot-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:31.977Z",
-        "lastAttemptAt": "2026-12-18T14:13:31.977Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:43.509Z",
+        "lastAttemptAt": "2026-12-23T19:37:43.509Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4653,8 +4606,8 @@
       "provider": "moonshot-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:33.534Z",
-        "lastAttemptAt": "2026-12-18T14:13:33.534Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:44.585Z",
+        "lastAttemptAt": "2026-12-23T19:37:44.585Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4711,8 +4664,8 @@
       "provider": "zhipu-cn",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:34.000Z",
-        "lastAttemptAt": "2026-12-18T14:13:34.000Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:44.841Z",
+        "lastAttemptAt": "2026-12-23T19:37:44.841Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4809,8 +4762,8 @@
       "provider": "zhipu-intl",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:34.830Z",
-        "lastAttemptAt": "2026-12-18T14:13:34.830Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:45.262Z",
+        "lastAttemptAt": "2026-12-23T19:37:45.262Z",
         "consecutiveFailures": 0
       },
       "source": {
@@ -4907,14 +4860,14 @@
       "schemaVersion": "1.0",
       "health": {
         "status": "healthy",
-        "lastSuccessfulAt": "2026-12-18T14:13:30.284Z",
-        "lastAttemptAt": "2026-12-18T14:13:30.284Z",
+        "lastSuccessfulAt": "2026-12-23T19:37:41.913Z",
+        "lastAttemptAt": "2026-12-23T19:37:41.913Z",
         "consecutiveFailures": 0
       },
       "source": {
         "url": "https://models.dev/api.json",
-        "retrievedAt": "2026-12-14T15:43:56.454Z",
-        "contentHash": "sha256:97d9612a12c0edcf7145f75d7d047232250ed0073cca74985ef737187f3ba895"
+        "retrievedAt": "2026-12-23T19:37:41.913Z",
+        "contentHash": "sha256:cd706ace7c56c16d265d31935f5e71395ba2fc0b4dc83640b9af7bbc0d0d2bd4"
       },
       "models": [
         {
@@ -8653,7 +8606,7 @@
           "referenceProvider": "tencent-tokenhub",
           "referenceModel": "hy4-flash",
           "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy4-flash/",
-          "status": "partial",
+          "status": "mismatch",
           "checks": [
             {
               "field": "createdAt",
@@ -8693,9 +8646,10 @@
               ],
               "reference": [
                 "text",
-                "image"
+                "image",
+                "video"
               ],
-              "status": "match"
+              "status": "mismatch"
             },
             {
               "field": "capabilities.outputModalities",
@@ -8733,7 +8687,7 @@
           "referenceProvider": "tencent-tokenhub",
           "referenceModel": "hy4",
           "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy4/",
-          "status": "partial",
+          "status": "mismatch",
           "checks": [
             {
               "field": "createdAt",
@@ -8773,9 +8727,10 @@
               ],
               "reference": [
                 "text",
-                "image"
+                "image",
+                "video"
               ],
-              "status": "match"
+              "status": "mismatch"
             },
             {
               "field": "capabilities.outputModalities",
