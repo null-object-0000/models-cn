@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T14:13:30.284Z",
-    "lastAttemptAt": "2026-12-18T14:13:30.284Z",
+    "lastSuccessfulAt": "2026-12-24T19:33:04.795Z",
+    "lastAttemptAt": "2026-12-24T19:33:04.795Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://models.dev/api.json",
-    "retrievedAt": "2026-12-14T15:43:56.454Z",
-    "contentHash": "sha256:97d9612a12c0edcf7145f75d7d047232250ed0073cca74985ef737187f3ba895"
+    "retrievedAt": "2026-12-24T19:33:04.795Z",
+    "contentHash": "sha256:58a16002d51b48dfd68282194ef1fc26e1ba404268b5711ec8bcff6828197014"
   },
   "models": [
     {
@@ -3748,12 +3748,12 @@
       "referenceProvider": "tencent-tokenhub",
       "referenceModel": "hy4-flash",
       "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy4-flash/",
-      "status": "partial",
+      "status": "mismatch",
       "checks": [
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-11-16",
+          "reference": "2026-12-24",
           "status": "missing"
         },
         {
@@ -3788,9 +3788,10 @@
           ],
           "reference": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
-          "status": "match"
+          "status": "mismatch"
         },
         {
           "field": "capabilities.outputModalities",
@@ -3828,7 +3829,7 @@
       "referenceProvider": "tencent-tokenhub",
       "referenceModel": "hy4",
       "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy4/",
-      "status": "partial",
+      "status": "mismatch",
       "checks": [
         {
           "field": "createdAt",
@@ -3868,9 +3869,10 @@
           ],
           "reference": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
-          "status": "match"
+          "status": "mismatch"
         },
         {
           "field": "capabilities.outputModalities",
