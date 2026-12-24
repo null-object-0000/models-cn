@@ -3,8 +3,8 @@
   "provider": "longcat",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T14:13:31.665Z",
-    "lastAttemptAt": "2026-12-18T14:13:31.665Z",
+    "lastSuccessfulAt": "2026-12-24T07:29:36.862Z",
+    "lastAttemptAt": "2026-12-24T07:29:36.862Z",
     "consecutiveFailures": 0
   },
   "source": {
