@@ -1,10 +1,11 @@
 {
   "schemaVersion": "1.0",
   "health": {
-    "status": "healthy",
+    "status": "error",
     "lastSuccessfulAt": "2026-12-18T14:13:04.011Z",
-    "lastAttemptAt": "2026-12-18T14:13:04.011Z",
-    "consecutiveFailures": 0
+    "lastAttemptAt": "2026-12-25T07:42:45.592Z",
+    "consecutiveFailures": 1,
+    "message": "moonshot-cn/kimi-k3.2-flash has no capabilities — add curated fields to data/manual/capabilities.json or collect them from official sources"
   },
   "id": "moonshot-cn",
   "name": "Kimi China",

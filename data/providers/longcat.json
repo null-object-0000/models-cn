@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T14:13:04.004Z",
-    "lastAttemptAt": "2026-12-18T14:13:04.004Z",
+    "lastSuccessfulAt": "2026-12-25T07:42:43.330Z",
+    "lastAttemptAt": "2026-12-25T07:42:43.330Z",
     "consecutiveFailures": 0
   },
   "id": "longcat",
@@ -115,8 +115,8 @@
       "url": "https://longcat.chat/platform/docs/zh/api/model",
       "kind": "model-metadata",
       "locale": "zh-CN",
-      "retrievedAt": "2026-11-02T01:06:33.511Z",
-      "contentHash": "sha256:9144d6d04e88f677ea6dd932264bbcb76aa4d20c7b342ca8e81a5ae26502aced"
+      "retrievedAt": "2026-12-25T07:42:43.330Z",
+      "contentHash": "sha256:48079d97e151f01d8d90ab7abef78750d4a3c96409b6d4145fc53a9eccc754ab"
     },
     {
       "url": "https://api.longcat.chat/openai/v1/models/LongCat-2.5",
