@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T14:13:04.017Z",
-    "lastAttemptAt": "2026-12-18T14:13:04.017Z",
+    "lastSuccessfulAt": "2026-12-25T19:20:39.270Z",
+    "lastAttemptAt": "2026-12-25T19:20:39.270Z",
     "consecutiveFailures": 0
   },
   "id": "qwen-cn",
@@ -819,16 +819,16 @@
       "url": "https://www.qianwenai.com/models",
       "kind": "model-metadata",
       "locale": "zh-CN",
-      "retrievedAt": "2026-12-18T13:57:25.256Z",
-      "contentHash": "sha256:ca97563317c2dc6e6803341ef74d1d5313b3a930628b991d5da71c9b2c8208a8"
+      "retrievedAt": "2026-12-25T19:20:39.270Z",
+      "contentHash": "sha256:af62e40af76b771c2cc78ee79b900077cdf7a2456751c14709d573b833162f57"
     },
     {
       "url": "https://www.qianwenai.com/models",
       "kind": "pricing",
       "locale": "zh-CN",
       "currency": "CNY",
-      "retrievedAt": "2026-12-18T14:13:04.017Z",
-      "contentHash": "sha256:05ea2f73c1ddd4258741d2f9ee05217075a3f4f9a5197e79849234a6370c04ca"
+      "retrievedAt": "2026-12-25T19:20:39.270Z",
+      "contentHash": "sha256:620da4472dd539e0684054e715bc644703fbb112c63c582d7202899cdda7288e"
     }
   ]
 }
