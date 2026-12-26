@@ -12,14 +12,14 @@
   },
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T14:13:04.032Z",
-    "lastAttemptAt": "2026-12-18T14:13:04.032Z",
+    "lastSuccessfulAt": "2026-12-26T07:19:36.557Z",
+    "lastAttemptAt": "2026-12-26T07:19:36.557Z",
     "consecutiveFailures": 0
   },
   "models": [
     {
       "id": "hy4-flash",
-      "name": "Hy4 flash",
+      "name": "Hy4.1 flash",
       "aliases": [],
       "capabilitiesSource": "docs",
       "capabilitiesEvidence": {
@@ -113,55 +113,6 @@
       ]
     },
     {
-      "id": "hy4-preview",
-      "name": "Hy4 preview（2026-12-07下线）",
-      "aliases": [],
-      "createdAt": "2026-08-28T05:57:52.000Z",
-      "createdAtSource": "release-notes",
-      "createdAtEvidence": {
-        "releaseNotesMentioned": true
-      },
-      "capabilitiesSource": "docs",
-      "capabilitiesEvidence": {
-        "sectionPresent": true,
-        "parsedFields": [
-          "inputModalities",
-          "outputModalities"
-        ],
-        "defaultedFields": []
-      },
-      "capabilities": {
-        "thinking": true,
-        "jsonOutput": true,
-        "toolCalls": true,
-        "inputModalities": [
-          "text"
-        ],
-        "outputModalities": [
-          "text"
-        ]
-      },
-      "limits": {
-        "contextTokens": 1048576,
-        "maxOutputTokens": 65536
-      },
-      "prices": [
-        {
-          "market": "china",
-          "currency": "CNY",
-          "unit": "1M_tokens",
-          "rateType": "standard",
-          "input": {
-            "standard": 6,
-            "cacheHit": 0.3
-          },
-          "output": 18,
-          "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055",
-          "validFrom": "2026-11-14T12:52:52.730Z"
-        }
-      ]
-    },
-    {
       "id": "hy3",
       "name": "Hy3",
       "aliases": [],
@@ -217,15 +168,15 @@
       "kind": "pricing",
       "locale": "zh-CN",
       "currency": "CNY",
-      "retrievedAt": "2026-11-16T08:01:45.459Z",
-      "contentHash": "sha256:4eebe417940eaf8e5da83e70ae80c6c449ed4a51d5c8fac12a6081b402b32f7f"
+      "retrievedAt": "2026-12-26T07:19:36.557Z",
+      "contentHash": "sha256:e40f7a88fe13aef8b90fc71a28bb14a4eef380b78a0d75331204dde84348b5c4"
     },
     {
       "url": "https://cloud.tencent.com/document/product/1823/130051",
       "kind": "model-metadata",
       "locale": "zh-CN",
-      "retrievedAt": "2026-11-16T08:01:45.459Z",
-      "contentHash": "sha256:e9b2b11dcfb8f48105919251fec0c433f55143f76e4c9f7d6d452ae8a2ad6694"
+      "retrievedAt": "2026-12-26T07:19:36.557Z",
+      "contentHash": "sha256:e93700373af9b479f7362a7a9c0c3c32ac2d834d40baede30c85a68fd240dd1f"
     },
     {
       "url": "https://api.hunyuan.tencent.com/api/blog/publicList",
