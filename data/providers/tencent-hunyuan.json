@@ -11,10 +11,11 @@
     "openai": "https://api.hunyuan.cloud.tencent.com/v1"
   },
   "health": {
-    "status": "healthy",
+    "status": "error",
     "lastSuccessfulAt": "2026-12-18T14:13:04.032Z",
-    "lastAttemptAt": "2026-12-18T14:13:04.032Z",
-    "consecutiveFailures": 0
+    "lastAttemptAt": "2026-12-26T18:08:35.766Z",
+    "consecutiveFailures": 1,
+    "message": "TokenHub pricing page is missing the inference price table"
   },
   "models": [
     {
