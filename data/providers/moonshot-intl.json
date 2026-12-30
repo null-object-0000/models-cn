@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-18T14:13:04.015Z",
-    "lastAttemptAt": "2026-12-18T14:13:04.015Z",
+    "lastSuccessfulAt": "2026-12-30T02:22:01.662Z",
+    "lastAttemptAt": "2026-12-30T02:22:01.662Z",
     "consecutiveFailures": 0
   },
   "id": "moonshot-intl",
@@ -17,6 +17,64 @@
     "openai": "https://api.moonshot.ai/v1"
   },
   "models": [
+    {
+      "id": "kimi-k3.2-flash",
+      "name": "kimi-k3.2-flash",
+      "aliases": [],
+      "capabilities": {
+        "thinking": true,
+        "thinkingModes": [
+          "thinking"
+        ],
+        "reasoningEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "dynamicTools": true,
+        "jsonOutput": true,
+        "toolCalls": true,
+        "inputModalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "outputModalities": [
+          "text"
+        ],
+        "supportedParameters": [
+          "reasoning_effort",
+          "tool_choice",
+          "temperature",
+          "top_p",
+          "n",
+          "presence_penalty",
+          "frequency_penalty"
+        ]
+      },
+      "limits": {
+        "contextTokens": 1048576
+      },
+      "prices": [
+        {
+          "market": "international",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "rateType": "standard",
+          "input": {
+            "cacheHit": 0.006,
+            "explicitCacheCreation": 0.3,
+            "explicitCacheCreation1h": 0.6,
+            "standard": 0.3
+          },
+          "output": 1.2,
+          "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
+          "validFrom": "2026-12-30T02:22:03.292Z"
+        }
+      ]
+    },
     {
       "id": "kimi-k3.1-pro",
       "name": "kimi-k3.1-pro",
@@ -351,22 +409,22 @@
       "kind": "pricing",
       "locale": "en",
       "currency": "USD",
-      "retrievedAt": "2026-11-02T01:06:33.545Z",
-      "contentHash": "sha256:958e373a7175bb87437ea4a1b134ad60e02e41a878d56c51e8dbc212437da2c9"
+      "retrievedAt": "2026-12-30T02:22:01.662Z",
+      "contentHash": "sha256:69456e7fd655883937d862a795fdce03c49e0778a4dfd04440de0a884c6c9926"
     },
     {
       "url": "https://platform.kimi.ai/docs/api/models-overview",
       "kind": "model-metadata",
       "locale": "en",
-      "retrievedAt": "2026-12-12T15:37:56.001Z",
-      "contentHash": "sha256:8aa124bb168a2b44e0fb76b7ecba0d511814fbd2f78036a52c3cc7fdf9cae22f"
+      "retrievedAt": "2026-12-30T02:22:01.662Z",
+      "contentHash": "sha256:2261567eb48ac7bb5015fcf28e90855dc78a8336c4006a4acd61387555e0d2d3"
     },
     {
       "url": "https://platform.kimi.ai/docs/guide/troubleshooting#kimi",
       "kind": "model-metadata",
       "locale": "en",
-      "retrievedAt": "2026-12-14T15:43:25.810Z",
-      "contentHash": "sha256:69b87beaec7e55faa8e5139915b311a0a394ee0d19160dd45d3e24cf366d57f5"
+      "retrievedAt": "2026-12-30T02:22:01.662Z",
+      "contentHash": "sha256:caf497564d0ee162961d0984352429ba59f3c96b4b25333032a640ab1b9c9f9a"
     }
   ]
 }
