@@ -3,8 +3,8 @@
   "provider": "zhipu-cn",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-30T02:22:29.363Z",
-    "lastAttemptAt": "2026-12-30T02:22:29.363Z",
+    "lastSuccessfulAt": "2026-12-31T20:34:24.219Z",
+    "lastAttemptAt": "2026-12-31T20:34:24.219Z",
     "consecutiveFailures": 0
   },
   "source": {

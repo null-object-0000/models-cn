@@ -12,8 +12,8 @@
   },
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-30T02:22:01.687Z",
-    "lastAttemptAt": "2026-12-30T02:22:01.687Z",
+    "lastSuccessfulAt": "2026-12-31T20:33:55.402Z",
+    "lastAttemptAt": "2026-12-31T20:33:55.402Z",
     "consecutiveFailures": 0
   },
   "models": [
@@ -111,55 +111,6 @@
           "validFrom": "2026-11-14T12:52:52.730Z"
         }
       ]
-    },
-    {
-      "id": "hy3",
-      "name": "Hy3",
-      "aliases": [],
-      "createdAt": "2026-07-06T06:36:51.000Z",
-      "createdAtSource": "release-notes",
-      "createdAtEvidence": {
-        "releaseNotesMentioned": true
-      },
-      "capabilitiesSource": "docs",
-      "capabilitiesEvidence": {
-        "sectionPresent": true,
-        "parsedFields": [
-          "inputModalities",
-          "outputModalities"
-        ],
-        "defaultedFields": []
-      },
-      "capabilities": {
-        "thinking": true,
-        "jsonOutput": true,
-        "toolCalls": true,
-        "inputModalities": [
-          "text"
-        ],
-        "outputModalities": [
-          "text"
-        ]
-      },
-      "limits": {
-        "contextTokens": 262144,
-        "maxOutputTokens": 131072
-      },
-      "prices": [
-        {
-          "market": "china",
-          "currency": "CNY",
-          "unit": "1M_tokens",
-          "rateType": "standard",
-          "input": {
-            "standard": 1,
-            "cacheHit": 0.25
-          },
-          "output": 4,
-          "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055",
-          "validFrom": "2026-11-14T12:52:52.730Z"
-        }
-      ]
     }
   ],
   "sources": [
@@ -168,8 +119,8 @@
       "kind": "pricing",
       "locale": "zh-CN",
       "currency": "CNY",
-      "retrievedAt": "2026-12-30T02:22:01.687Z",
-      "contentHash": "sha256:e40f7a88fe13aef8b90fc71a28bb14a4eef380b78a0d75331204dde84348b5c4"
+      "retrievedAt": "2026-12-31T20:33:55.402Z",
+      "contentHash": "sha256:7c3f0b0c9d766140426cc3d49f19bf6935f43e37eb132fb77a2b7bad13200187"
     },
     {
       "url": "https://cloud.tencent.com/document/product/1823/130051",
