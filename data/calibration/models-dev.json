@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-30T02:22:26.145Z",
-    "lastAttemptAt": "2026-12-30T02:22:26.145Z",
+    "lastSuccessfulAt": "2026-12-31T07:59:34.645Z",
+    "lastAttemptAt": "2026-12-31T07:59:34.645Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://models.dev/api.json",
-    "retrievedAt": "2026-12-30T02:22:26.145Z",
-    "contentHash": "sha256:69c3338801f40447480103fef91bb1c8bb59cce2342180b4a98a482b3830084e"
+    "retrievedAt": "2026-12-31T07:59:34.645Z",
+    "contentHash": "sha256:35c2eb73a796afaef593d193b2c7bdd7c854b94e26715bddd062fd467480e1fa"
   },
   "models": [
     {
@@ -4064,84 +4064,6 @@
           "field": "prices.USD.output",
           "official": null,
           "reference": 2.501,
-          "status": "missing"
-        }
-      ]
-    },
-    {
-      "provider": "tencent-hunyuan",
-      "model": "hy3",
-      "referenceProvider": "tencent-tokenhub",
-      "referenceModel": "hy3",
-      "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy3/",
-      "status": "mismatch",
-      "checks": [
-        {
-          "field": "createdAt",
-          "official": "2026-07-06",
-          "reference": "2026-07-06",
-          "status": "match"
-        },
-        {
-          "field": "limits.contextTokens",
-          "official": 262144,
-          "reference": 256000,
-          "status": "match"
-        },
-        {
-          "field": "limits.maxOutputTokens",
-          "official": 131072,
-          "reference": 128000,
-          "status": "mismatch"
-        },
-        {
-          "field": "capabilities.thinking",
-          "official": true,
-          "reference": true,
-          "status": "match"
-        },
-        {
-          "field": "capabilities.toolCalls",
-          "official": true,
-          "reference": true,
-          "status": "match"
-        },
-        {
-          "field": "capabilities.inputModalities",
-          "official": [
-            "text"
-          ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
-        },
-        {
-          "field": "capabilities.outputModalities",
-          "official": [
-            "text"
-          ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
-        },
-        {
-          "field": "prices.USD.input.standard",
-          "official": null,
-          "reference": 0.132,
-          "status": "missing"
-        },
-        {
-          "field": "prices.USD.input.cacheHit",
-          "official": null,
-          "reference": 0.033,
-          "status": "missing"
-        },
-        {
-          "field": "prices.USD.output",
-          "official": null,
-          "reference": 0.528,
           "status": "missing"
         }
       ]

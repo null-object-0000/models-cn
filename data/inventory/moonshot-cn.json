@@ -3,8 +3,8 @@
   "provider": "moonshot-cn",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-30T02:22:27.937Z",
-    "lastAttemptAt": "2026-12-30T02:22:27.937Z",
+    "lastSuccessfulAt": "2026-12-31T07:59:36.333Z",
+    "lastAttemptAt": "2026-12-31T07:59:36.333Z",
     "consecutiveFailures": 0
   },
   "source": {
