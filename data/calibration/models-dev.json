@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-30T02:22:26.145Z",
-    "lastAttemptAt": "2026-12-30T02:22:26.145Z",
+    "lastSuccessfulAt": "2026-12-31T20:34:20.982Z",
+    "lastAttemptAt": "2026-12-31T20:34:20.982Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://models.dev/api.json",
-    "retrievedAt": "2026-12-30T02:22:26.145Z",
-    "contentHash": "sha256:69c3338801f40447480103fef91bb1c8bb59cce2342180b4a98a482b3830084e"
+    "retrievedAt": "2026-12-31T20:34:20.982Z",
+    "contentHash": "sha256:1bb292312ce37e9702a3ad6163c4d589ccb4847b68841bbf26d3bda743445d93"
   },
   "models": [
     {
@@ -174,37 +174,37 @@
       "referenceProvider": "moonshotai",
       "referenceModel": "kimi-k2.7-code",
       "referenceUrl": "https://models.dev/models/moonshotai/kimi-k2.7-code/",
-      "status": "partial",
+      "status": "missing",
       "checks": [
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-06-12",
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "limits.contextTokens",
           "official": 262144,
-          "reference": 262144,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "limits.maxOutputTokens",
           "official": null,
-          "reference": 262144,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "capabilities.thinking",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.toolCalls",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.inputModalities",
@@ -213,39 +213,33 @@
             "image",
             "video"
           ],
-          "reference": [
-            "text",
-            "image",
-            "video"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.outputModalities",
           "official": [
             "text"
           ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.standard",
           "official": null,
-          "reference": 0.95,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
           "official": null,
-          "reference": 0.19,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "prices.USD.output",
           "official": null,
-          "reference": 4,
+          "reference": null,
           "status": "missing"
         }
       ]
@@ -256,37 +250,37 @@
       "referenceProvider": "moonshotai",
       "referenceModel": "kimi-k2.7-code-highspeed",
       "referenceUrl": "https://models.dev/models/moonshotai/kimi-k2.7-code-highspeed/",
-      "status": "partial",
+      "status": "missing",
       "checks": [
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-06-12",
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "limits.contextTokens",
           "official": 262144,
-          "reference": 262144,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "limits.maxOutputTokens",
           "official": null,
-          "reference": 262144,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "capabilities.thinking",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.toolCalls",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.inputModalities",
@@ -295,39 +289,33 @@
             "image",
             "video"
           ],
-          "reference": [
-            "text",
-            "image",
-            "video"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.outputModalities",
           "official": [
             "text"
           ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.standard",
           "official": null,
-          "reference": 1.9,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
           "official": null,
-          "reference": 0.38,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "prices.USD.output",
           "official": null,
-          "reference": 8,
+          "reference": null,
           "status": "missing"
         }
       ]
@@ -338,37 +326,37 @@
       "referenceProvider": "moonshotai",
       "referenceModel": "kimi-k2.6",
       "referenceUrl": "https://models.dev/models/moonshotai/kimi-k2.6/",
-      "status": "partial",
+      "status": "missing",
       "checks": [
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-04-20",
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "limits.contextTokens",
           "official": 262144,
-          "reference": 262144,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "limits.maxOutputTokens",
           "official": null,
-          "reference": 262144,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "capabilities.thinking",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.toolCalls",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.inputModalities",
@@ -377,39 +365,33 @@
             "image",
             "video"
           ],
-          "reference": [
-            "text",
-            "image",
-            "video"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.outputModalities",
           "official": [
             "text"
           ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.standard",
           "official": null,
-          "reference": 0.95,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
           "official": null,
-          "reference": 0.16,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "prices.USD.output",
           "official": null,
-          "reference": 4,
+          "reference": null,
           "status": "missing"
         }
       ]
@@ -572,37 +554,37 @@
       "referenceProvider": "moonshotai",
       "referenceModel": "kimi-k2.7-code",
       "referenceUrl": "https://models.dev/models/moonshotai/kimi-k2.7-code/",
-      "status": "partial",
+      "status": "missing",
       "checks": [
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-06-12",
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "limits.contextTokens",
           "official": 262144,
-          "reference": 262144,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "limits.maxOutputTokens",
           "official": null,
-          "reference": 262144,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "capabilities.thinking",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.toolCalls",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.inputModalities",
@@ -611,40 +593,34 @@
             "image",
             "video"
           ],
-          "reference": [
-            "text",
-            "image",
-            "video"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.outputModalities",
           "official": [
             "text"
           ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.standard",
           "official": 0.95,
-          "reference": 0.95,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
           "official": 0.19,
-          "reference": 0.19,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.output",
           "official": 4,
-          "reference": 4,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         }
       ]
     },
@@ -654,37 +630,37 @@
       "referenceProvider": "moonshotai",
       "referenceModel": "kimi-k2.7-code-highspeed",
       "referenceUrl": "https://models.dev/models/moonshotai/kimi-k2.7-code-highspeed/",
-      "status": "partial",
+      "status": "missing",
       "checks": [
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-06-12",
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "limits.contextTokens",
           "official": 262144,
-          "reference": 262144,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "limits.maxOutputTokens",
           "official": null,
-          "reference": 262144,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "capabilities.thinking",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.toolCalls",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.inputModalities",
@@ -693,40 +669,34 @@
             "image",
             "video"
           ],
-          "reference": [
-            "text",
-            "image",
-            "video"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.outputModalities",
           "official": [
             "text"
           ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.standard",
           "official": 1.9,
-          "reference": 1.9,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
           "official": 0.38,
-          "reference": 0.38,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.output",
           "official": 8,
-          "reference": 8,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         }
       ]
     },
@@ -736,37 +706,37 @@
       "referenceProvider": "moonshotai",
       "referenceModel": "kimi-k2.6",
       "referenceUrl": "https://models.dev/models/moonshotai/kimi-k2.6/",
-      "status": "partial",
+      "status": "missing",
       "checks": [
         {
           "field": "createdAt",
           "official": null,
-          "reference": "2026-04-20",
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "limits.contextTokens",
           "official": 262144,
-          "reference": 262144,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "limits.maxOutputTokens",
           "official": null,
-          "reference": 262144,
+          "reference": null,
           "status": "missing"
         },
         {
           "field": "capabilities.thinking",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.toolCalls",
           "official": true,
-          "reference": true,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.inputModalities",
@@ -775,40 +745,34 @@
             "image",
             "video"
           ],
-          "reference": [
-            "text",
-            "image",
-            "video"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "capabilities.outputModalities",
           "official": [
             "text"
           ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.standard",
           "official": 0.95,
-          "reference": 0.95,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.input.cacheHit",
           "official": 0.16,
-          "reference": 0.16,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         },
         {
           "field": "prices.USD.output",
           "official": 4,
-          "reference": 4,
-          "status": "match"
+          "reference": null,
+          "status": "missing"
         }
       ]
     },
@@ -4064,84 +4028,6 @@
           "field": "prices.USD.output",
           "official": null,
           "reference": 2.501,
-          "status": "missing"
-        }
-      ]
-    },
-    {
-      "provider": "tencent-hunyuan",
-      "model": "hy3",
-      "referenceProvider": "tencent-tokenhub",
-      "referenceModel": "hy3",
-      "referenceUrl": "https://models.dev/models/tencent-tokenhub/hy3/",
-      "status": "mismatch",
-      "checks": [
-        {
-          "field": "createdAt",
-          "official": "2026-07-06",
-          "reference": "2026-07-06",
-          "status": "match"
-        },
-        {
-          "field": "limits.contextTokens",
-          "official": 262144,
-          "reference": 256000,
-          "status": "match"
-        },
-        {
-          "field": "limits.maxOutputTokens",
-          "official": 131072,
-          "reference": 128000,
-          "status": "mismatch"
-        },
-        {
-          "field": "capabilities.thinking",
-          "official": true,
-          "reference": true,
-          "status": "match"
-        },
-        {
-          "field": "capabilities.toolCalls",
-          "official": true,
-          "reference": true,
-          "status": "match"
-        },
-        {
-          "field": "capabilities.inputModalities",
-          "official": [
-            "text"
-          ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
-        },
-        {
-          "field": "capabilities.outputModalities",
-          "official": [
-            "text"
-          ],
-          "reference": [
-            "text"
-          ],
-          "status": "match"
-        },
-        {
-          "field": "prices.USD.input.standard",
-          "official": null,
-          "reference": 0.132,
-          "status": "missing"
-        },
-        {
-          "field": "prices.USD.input.cacheHit",
-          "official": null,
-          "reference": 0.033,
-          "status": "missing"
-        },
-        {
-          "field": "prices.USD.output",
-          "official": null,
-          "reference": 0.528,
           "status": "missing"
         }
       ]

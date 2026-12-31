@@ -3,31 +3,16 @@
   "provider": "moonshot-intl",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-30T02:22:29.098Z",
-    "lastAttemptAt": "2026-12-30T02:22:29.098Z",
+    "lastSuccessfulAt": "2026-12-31T20:34:23.810Z",
+    "lastAttemptAt": "2026-12-31T20:34:23.810Z",
     "consecutiveFailures": 0
   },
   "source": {
     "url": "https://api.moonshot.ai/v1/models",
-    "retrievedAt": "2026-12-30T02:22:29.098Z",
-    "contentHash": "sha256:0851269411ec38828ce7f1f6645970245c927d3c45a275b5ca3ceeb10cb533cc"
+    "retrievedAt": "2026-12-31T20:34:23.810Z",
+    "contentHash": "sha256:4bdd3da43dd9b7873ca0f5f92c31df2fe34105e7b198d31bc1a06e453a826089"
   },
   "models": [
-    {
-      "id": "kimi-k2.6",
-      "ownedBy": "moonshot",
-      "contextTokens": 262144
-    },
-    {
-      "id": "kimi-k2.7-code",
-      "ownedBy": "moonshot",
-      "contextTokens": 262144
-    },
-    {
-      "id": "kimi-k2.7-code-highspeed",
-      "ownedBy": "moonshot",
-      "contextTokens": 262144
-    },
     {
       "id": "kimi-k3",
       "ownedBy": "moonshot",
@@ -47,9 +32,6 @@
   "comparison": {
     "status": "mismatch",
     "pricedAndListed": [
-      "kimi-k2.6",
-      "kimi-k2.7-code",
-      "kimi-k2.7-code-highspeed",
       "kimi-k3",
       "kimi-k3.1-pro",
       "kimi-k3.2-flash"
@@ -57,6 +39,9 @@
     "aliasesAndListed": [],
     "listedWithoutPricing": [],
     "pricedButNotListed": [
+      "kimi-k2.6",
+      "kimi-k2.7-code",
+      "kimi-k2.7-code-highspeed",
       "kimi-k3.1-pro-highspeed"
     ],
     "activeAliasesNotListed": []
