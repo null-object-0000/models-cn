@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0",
   "health": {
-    "status": "healthy",
+    "status": "error",
     "lastSuccessfulAt": "2026-12-31T20:33:55.401Z",
-    "lastAttemptAt": "2026-12-31T20:33:55.401Z",
-    "consecutiveFailures": 0,
+    "lastAttemptAt": "2027-01-01T08:27:41.414Z",
+    "consecutiveFailures": 1,
     "warnings": [
       {
         "code": "createdAt-not-documented",
@@ -23,7 +23,8 @@
           "glm-4-long"
         ]
       }
-    ]
+    ],
+    "message": "fetch failed"
   },
   "id": "zhipu-cn",
   "name": "Zhipu China",

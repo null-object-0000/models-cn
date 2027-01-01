@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "health": {
     "status": "healthy",
-    "lastSuccessfulAt": "2026-12-31T20:33:55.388Z",
-    "lastAttemptAt": "2026-12-31T20:33:55.388Z",
+    "lastSuccessfulAt": "2027-01-01T08:27:06.851Z",
+    "lastAttemptAt": "2027-01-01T08:27:06.851Z",
     "consecutiveFailures": 0
   },
   "id": "qwen-cn",
@@ -827,7 +827,7 @@
       "kind": "pricing",
       "locale": "zh-CN",
       "currency": "CNY",
-      "retrievedAt": "2026-12-31T20:33:55.388Z",
+      "retrievedAt": "2027-01-01T08:27:06.851Z",
       "contentHash": "sha256:ea591002630647c10375ea3f073e35eab372e3ed2134f04a18d56513d6b696b1"
     }
   ]
